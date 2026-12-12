@@ -1,0 +1,35 @@
+# PDA日本語リーダー（非公式）
+
+At Peace Parents のブログ記事の日本語索引と、PDA専用の用語集・翻訳ガイドラインです。公式の日本語版ではありません。医学的な助言ではありません。
+
+## AI向け資料
+
+- [利用指針（最初に読む）](https://lz80b.github.io/pda-reader/ai/guide.md)
+- [全記事索引（簡潔）](https://lz80b.github.io/pda-reader/ai/catalog.md)
+- [テーマ別索引（HTML版の入口）](https://lz80b.github.io/pda-reader/ai/index.html)
+
+## テーマ別索引（Markdown）
+
+- [PDAの基本理解](https://lz80b.github.io/pda-reader/ai/topics/basics.md)
+- [神経系と脅威反応](https://lz80b.github.io/pda-reader/ai/topics/nervous-system.md)
+- [安心感と自律性](https://lz80b.github.io/pda-reader/ai/topics/autonomy-safety.md)
+- [要求の低減と環境調整](https://lz80b.github.io/pda-reader/ai/topics/accommodations.md)
+- [実践的対応とコミュニケーション](https://lz80b.github.io/pda-reader/ai/topics/practical.md)
+- [メルトダウンとマスキング](https://lz80b.github.io/pda-reader/ai/topics/meltdown-masking.md)
+- [バーンアウトと回復](https://lz80b.github.io/pda-reader/ai/topics/burnout-recovery.md)
+- [受容と家族生活](https://lz80b.github.io/pda-reader/ai/topics/acceptance-family.md)
+- [きょうだい児と家族の安全](https://lz80b.github.io/pda-reader/ai/topics/siblings.md)
+- [学校・医療・支援者への働きかけ](https://lz80b.github.io/pda-reader/ai/topics/school-services.md)
+- [食事・睡眠・季節行事](https://lz80b.github.io/pda-reader/ai/topics/daily-life.md)
+- [研究・診断・医学的知見](https://lz80b.github.io/pda-reader/ai/topics/research-diagnosis.md)
+- [長期的視点と親の支え](https://lz80b.github.io/pda-reader/ai/topics/long-term.md)
+- [経験談・実例](https://lz80b.github.io/pda-reader/ai/topics/real-stories.md)
+
+## 参照資料
+
+- [用語集（完全版）](https://lz80b.github.io/pda-reader/glossary.md)
+- [翻訳ガイドライン](https://lz80b.github.io/pda-reader/translation.md)
+
+## 注意
+
+概要は索引用で、原文を確認していない場合があります。取得できなかった情報を推測しないでください。

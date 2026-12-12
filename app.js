@@ -197,6 +197,42 @@ function renderIndex(){
   else{empty.hidden=true;grid.hidden=false;for(const a of gridItems)grid.appendChild(card(a));}
 }
 
+// ---------- AI session launcher ----------
+// Base URL comes from the page location, so no account name is hard-coded.
+function siteBase(){return new URL('.',location.href).href;}
+function launchPrompt(full){
+  const b=siteBase();
+  const head=`PDA関連の文献を日本語で探し、読解を支援するアシスタントとして振る舞ってください。
+
+最初に次の資料を取得してください。取得できない資料がある場合は、その旨を伝え、内容を推測しないでください。
+- AI向け入口（llms.txt）：${b}llms.txt
+- 利用指針：${b}ai/guide.md
+- 全記事索引：${b}ai/catalog.md
+- テーマ別索引：${b}ai/index.html（テーマに応じて ai/topics/ 以下を取得）
+- 用語集（完全版）：${b}glossary.md
+- 翻訳ガイドライン：${b}translation.md
+
+記事を推薦するときは、日本語タイトル、公開日、概要、推薦理由、原文URLを示してください。概要が原文未照合であることを明示してください。`;
+  if(!full)return head;
+  return `${head}
+
+【PDA専用用語集（短縮版）】
+${shortGlossary}
+
+【翻訳方針】
+${rules}`;
+}
+function setLaunchLinks(){
+  const p=encodeURIComponent(launchPrompt(false));
+  $('launch-chatgpt').href=`https://chatgpt.com/?q=${p}`;
+  $('launch-claude').href=`https://claude.ai/new?q=${p}`;
+}
+$('launch-copy').addEventListener('click',()=>{
+  copyFeedback(launchPrompt(true));
+});
+
+setLaunchLinks();
+
 // ---------- existing arbitrary-URL flow ----------
 let full=null;
 function refresh(){

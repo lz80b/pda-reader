@@ -47,6 +47,22 @@ details textarea{width:100%;margin:0;padding:12px;font-size:13px;line-height:1.5
 <p class="intro">海外のPDA（病的要求回避）関連の記事を、統一した用語で日本語で読むための非公式ツールです。記事本文は転載しません。</p>
 </header>
 
+<!-- AI session launcher -->
+<section id="launch-section">
+<h2>AIでPDAの文献を探す</h2>
+<p>利用中のAIチャットを開き、PDA専用の文献探索・読解アシスタントとして使えます。記事の検索、推薦、読解、追加質問を同じチャットで続けられます。</p>
+<div class="actions">
+  <a id="launch-chatgpt" class="linkbutton primary" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">ChatGPTでPDAについて調べる</a>
+  <a id="launch-claude" class="linkbutton" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new">ClaudeでPDAについて調べる</a>
+</div>
+<div class="actions"><button id="launch-copy" type="button">導入プロンプトをコピー</button></div>
+<p id="launch-status" class="status" role="status" aria-live="polite"></p>
+<details><summary>その他のAIで使う</summary>
+<p class="small">Geminiなどでは、「導入プロンプトをコピー」で得た文章を新しいチャットに貼り付けて送信してください。コピーした導入プロンプトには、参照先のURLと短縮版の用語集・翻訳方針が含まれます。AIが参照先を開けない場合でも、同じ文章で読解を始められます。</p>
+<p class="small">ログイン状態や、AIがWebページを取得できるかは利用環境によって異なります。</p>
+</details>
+</section>
+
 <!-- Article index -->
 <section id="index-section">
 <h2>1. 記事一覧</h2>
