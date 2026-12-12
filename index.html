@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>PDA日本語リーダー</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f6f2;--panel:#fff;--ink:#24332d;--muted:#58665f;--line:#d7dfd8;--accent:#255d49;--soft:#edf4ef;--chip:#e8efe9;--chip-hover:#d8e4da}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,sans-serif}main{max-width:720px;margin:auto;padding:42px 20px}h1{font-size:clamp(27px,6vw,36px);line-height:1.3;margin:0 0 12px}h2{font-size:20px;margin:0 0 12px}p{margin:0 0 14px}.intro{color:var(--muted)}section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;margin:20px 0}label{font-weight:650;display:block;margin-bottom:8px}input,textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px}input{margin-bottom:12px}textarea{min-height:120px}button,.linkbutton{display:inline-block;font:inherit;font-weight:650;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:11px 16px;text-decoration:none;text-align:center}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #6baa92;outline-offset:3px}.primary{background:var(--accent);color:white;border-color:var(--accent)}.actions{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}.actions>*{flex:1 1 140px}.small{font-size:14px;color:var(--muted)}a{color:var(--accent)}.status{min-height:1.6em;font-size:14px;margin:0}.eyebrow{font-size:13px;letter-spacing:.08em;font-weight:700;color:var(--accent);margin-bottom:7px}summary{cursor:pointer}footer{font-size:13px;color:var(--muted)}[hidden]{display:none!important}@media(prefers-color-scheme:dark){:root{--bg:#171e1b;--panel:#202b26;--ink:#ecf3ee;--muted:#b6c4bb;--line:#435148;--accent:#a0d5bd;--soft:#29372f}.primary{color:#14291f}}@media(max-width:480px){main{padding:25px 14px}section{padding:17px}}
+
+/* ---- Article index ---- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 16px}
+.toolbar .flex1{min-width:220px;flex:1}
+.toolbar select{flex:0 0 auto;width:auto;padding:10px 12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 16px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:20px;background:var(--chip);color:var(--ink);font-size:13px;cursor:pointer;user-select:none}
+.chip.active{border-color:var(--accent);background:var(--accent);color:#fff}
+.chip .remove{font-size:16px;line-height:1}
+.count{font-size:13px;color:var(--muted);margin:0 0 16px}
+.featured{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 16px}
+.featured .card{flex:1 1 calc(50% - 6px);min-width:200px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column}
+.card.featured{padding:18px}
+.card .kicker{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;font-weight:700}
+.card h3{font-size:16px;line-height:1.35;margin:0 0 6px}
+.card .title-en{font-size:13px;color:var(--muted);margin:0 0 8px}
+.card .meta{font-size:12px;color:var(--muted);margin:0 0 8px;display:flex;gap:10px;flex-wrap:wrap}
+.card .meta span{white-space:nowrap}
+.card p{font-size:14px;line-height:1.5;margin:0 0 10px;flex:1}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.card .tags span{font-size:11px;border:1px solid var(--line);border-radius:8px;padding:3px 8px;color:var(--muted);background:var(--soft)}
+.card .actions{margin-top:12px}
+.card .actions button{font-size:13px;padding:8px 12px;flex:1 1 auto}
+.airow{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.airow button{font-size:12px;padding:7px 10px;flex:1 1 auto}
+.empty{text-align:center;color:var(--muted);padding:26px 0}
+
+/* Ask-AI widget fallbacks keep existing styles */
+details{margin-top:10px;border:1px solid var(--line);border-radius:12px}
+details summary{padding:10px 14px;font-weight:650;border-bottom:1px solid var(--line);list-style:none}
+details textarea{width:100%;margin:0;padding:12px;font-size:13px;line-height:1.5;resize:vertical;border:none;border-radius:0 0 12px 12px}
+</style>
+</head>
+<body><main>
+<header>
+<div class="eyebrow">PDA READING GUIDE</div>
+<h1>PDA日本語リーダー</h1>
+<p class="intro">海外のPDA（病的要求回避）関連の記事を、統一した用語で日本語で読むための非公式ツールです。記事本文は転載しません。</p>
+</header>
+
+<!-- Article index -->
+<section id="index-section">
+<h2>1. 記事一覧</h2>
+<p class="small">At Peace Parents（Casey Ehrlich氏）のブログから、日本語で読む価値のある記事を索引にしました。原文は各記事のリンクから開けます。</p>
+
+<div class="toolbar">
+  <input id="search" type="search" placeholder="キーワードで検索（日本語・英語・タグ）" inputmode="search" autocapitalize="none">
+  <select id="sort">
+    <option value="desc">公開日：新しい順</option>
+    <option value="asc">公開日：古い順</option>
+  </select>
+</div>
+<div class="chips" id="chip-list"></div>
+<p id="result-count" class="count"></p>
+
+<div id="featured-label" class="kicker" style="margin:18px 0 8px;font-weight:700">おすすめ記事</div>
+<div class="featured" id="featured-list"></div>
+
+<div class="grid" id="article-grid"></div>
+<p id="empty-msg" class="empty" hidden>条件に合う記事はありません。</p>
+</section>
+
+<!-- Existing: read any article -->
+<section>
+<h2>2. 任意の記事を AI で読む</h2>
+<label for="article">記事URL（空欄でも使えます）</label>
+<input id="article" type="url" inputmode="url" autocomplete="off" placeholder="https://www.atpeaceparents.com/blog/..." maxlength="1000">
+<p class="small">空欄で始めれば、開いたAIチャットに記事のURLや原文を順次貼り付けられます。</p>
+<p><a href="https://www.atpeaceparents.com/blog" target="_blank" rel="noopener noreferrer">At Peace Parentsの公式ブログを開く ↗</a></p>
+</section>
+
+<section>
+<h2>3. AIを選んで読む</h2>
+<p>翻訳用語と翻訳方針が自動で付加されます。利用中のAIサービスを選んでください。</p>
+<ask-ai id="widget" services="chatgpt,claude,gemini" show-labels size="lg" label="AIを選ぶ" label-position="top" variant="outline" context="none"></ask-ai>
+<div id="fallback" class="actions"><a id="chatgpt" class="linkbutton primary" target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">ChatGPT</a><a id="claude" class="linkbutton" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new">Claude</a><button id="gemini" type="button">Gemini</button></div>
+<p class="small">Geminiではプロンプトを貼り付けて送信してください。ログインや送信操作が必要な場合があります。URLをAIが取得できない場合は、原文をコピーしてAIに貼り付けてください。</p>
+<div class="actions"><button id="copy" type="button">翻訳指示をコピー</button><button id="copyfull" type="button" disabled>完全版をコピー</button></div><p id="status" class="status" role="status" aria-live="polite"></p>
+<details><summary>AIへ渡す指示を確認する</summary><textarea id="preview" readonly aria-label="翻訳指示プレビュー"></textarea></details>
+</section>
+
+<section>
+<h2>用語集・翻訳方針</h2>
+<p><a href="glossary.md" target="_blank" rel="noopener">完全版の用語集（Markdown）</a>　<a href="translation.md" target="_blank" rel="noopener">翻訳ガイドライン</a></p>
+<p class="small">AIの出力は誤訳や事実誤認を含む場合があります。原文を参照してください。</p>
+</section>
+
+<footer>At Peace Parentsの公式日本語版ではありません。記事本文の転載は行いません。入力URL・プロンプトは選択したAIサービスに渡されます。このサイト自体には入力内容を保存する仕組みはありません。</footer>
+</main><script src="app.js" defer></script><script src="https://cdn.jsdelivr.net/npm/ask-ai-widget@0.1.0/dist/ask-ai.min.js" defer></script></body></html>

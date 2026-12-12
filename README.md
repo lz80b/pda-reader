@@ -1,0 +1,72 @@
+# PDA日本語リーダー（非公式）
+
+At Peace Parents（Casey Ehrlich氏）のブログ記事を、PDA専用の用語集と翻訳方針を使って日本語で読むための非公式の静的サイトです。
+At Peace Parentsの公式日本語版ではありません。記事本文は転載しません。医学的助言ではありません。
+
+APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScript のみで動きます。
+
+## 構成
+
+| ファイル | 役割 |
+|---|---|
+| `index.html` | 画面 |
+| `app.js` | 記事一覧の検索・絞り込み・並び替え、AI用プロンプト生成 |
+| `glossary.md` | 完全版の用語集 |
+| `translation.md` | 翻訳ガイドライン |
+| `data/articles.json` | サイトが読む記事索引（110件） |
+| `data/articles_raw.json` | 収集スクリプトの出力（タイトル・URL・日付・タグのみ） |
+| `scripts/collect-articles.py` | ブログ一覧からメタデータを収集（サイトとは独立） |
+| `scripts/merge-articles.py` | 収集結果と手作業の日本語情報を統合して `articles.json` を生成 |
+| `scripts/validate-articles.py` | `articles.json` / `articles_raw.json` の整合性チェック |
+
+## 記事データについて
+
+- `data/articles.json` は110件すべてを含みます。
+- `featured: true` の10件が「おすすめ記事」として上部に表示されます。
+- 日本語の概要（`summary_ja`）と日本語タイトルは、原文を確認した52件のみ付いています。残り58件は英語タイトルのみで、概要は空欄です（未確認の内容を書かないため）。画面では「概要は未作成です」と表示されます。
+- 記事本文・全文翻訳は含みません。
+
+## ローカルで動かす
+
+```sh
+cd pda-reader
+python3 -m http.server 8000
+```
+
+ブラウザで http://localhost:8000/ を開きます。`glossary.md` / `translation.md` の取得や完全版コピーは、`file://` では動きません。HTTP経由で開いてください。
+
+## データを更新する
+
+```sh
+python3 scripts/collect-articles.py     # 一覧ページからメタデータを取得 → data/articles_raw.json
+python3 scripts/merge-articles.py      # 既存の日本語情報と統合 → data/articles.json
+python3 scripts/validate-articles.py   # 検証
+```
+
+`collect-articles.py` は公開ブログの一覧ページ（`/blog?page=1〜5`）にアクセスします。頻繁に実行せず、必要なときだけ使ってください。
+`merge-articles.py` は既存の `articles.json` の日本語フィールドを上書きしません。新規記事を追加するときは、原文を確認してから `summary_ja` を手で書いてください。
+
+## GitHub Pages で公開する
+
+公開前に次を確認してください。
+
+1. 公開先のGitHubアカウントとリポジトリ名を決める。
+2. 公開するファイル一覧を確認する（`.gitignore` で除外されていることも確認）。
+3. リポジトリを作成し、`main` に push する。
+4. Settings → Pages → Deploy from a branch → `main` / `(root)` を選ぶ。
+
+公開URLは `https://<owner>.github.io/<repo>/` です。サブディレクトリでも動くよう、すべてのパスを相対パスにしています。
+
+## AIへの渡し方
+
+- **Geminiのように URL で指示を渡せないサービス**では、指示をコピーして貼り付けてください。
+- **ChatGPT / Claude** では、記事ごとのボタンから指示付きで新しいチャットを開けます（`?q=` パラメータ）。ただし、この動作は実機で未確認です。
+- **任意の記事URL**は、記事欄に入力してから AI を選びます。URLを AI が取得できない場合は、原文を貼り付けてもらう流れになります。
+- 指示文には、短縮用語集・翻訳方針・完全版へのリンク（取得可能な場合）が含まれます。
+- 外部AIのログイン状態、無料枠、URL取得の可否は保証されません。
+- 外部AIへ送られるのは、選んだ記事のURL・タイトル・指示文です。このサイトは入力内容を保存しません。
+
+## 外部ライブラリ
+
+- ask-ai-widget 0.1.0（MIT、https://github.com/agilek/ask-ai-widget）を jsDelivr CDN から読み込みます。
+- CDN が読めない場合は、ボタンとコピー操作によるフォールバックで動きます。
