@@ -814,7 +814,7 @@
     "author": "Casey Ehrlich",
     "published_at": "2024-08-16",
     "title_en": "PDA and the &quot;Stickiest Basic Need&quot;: what six years taught me",
-    "title_ja": "最も手放しにくい基本的欲求：乾燥マンゴーの話",
+    "title_ja": "PDAと最も改善しにくい基本的欲求：6年間で学んだこと",
     "url": "https://www.atpeaceparents.com/blog/Six-years-ago",
     "summary_ja": "食事や睡眠、トイレ、身支度など、PDAの子どもにとって一番避けやすい基本的な欲求があると述べます。筆者は、家族の滞在中に息子が釣りを楽しんだ様子と、6年前の経験から、基本的な欲求の場面で柔軟性と自律を少しずつ取り入れることを勧めています。",
     "source_tags": [],
@@ -826,7 +826,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": true,
+    "featured_order": 10
   },
   {
     "id": "worse-before-better",

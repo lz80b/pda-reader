@@ -76,7 +76,7 @@
 | 2024-08-29 | 自分の直感を信じ直す：PDAの親へ（Trusting your instincts as a PDA parent） | 神経系と脅威反応、学校・医療・支援者への働きかけ、研究・診断・医学的知見、長期的視点と親の支え | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/trusting-yourself-again) |
 | 2024-08-22 | 新学期への不安と、学校が合わない時の進め方（Back to school anxiety for PDA parents: you are not alone） | 受容と家族生活、学校・医療・支援者への働きかけ | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/back-to-school-dread) |
 | 2024-08-18 | PDA環境調整：なぜ事態は良くなる前に悪く見えるのか（PDA accommodations and why things look worse before better） | PDAの基本理解、神経系と脅威反応、要求の低減と環境調整、バーンアウトと回復、受容と家族生活、経験談・実例 | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/It-gets-worse-before-it-gets-better) |
-| 2024-08-16 | 最も手放しにくい基本的欲求：乾燥マンゴーの話（PDA and the &quot;Stickiest Basic Need&quot;: what six years taught me） | 神経系と脅威反応、要求の低減と環境調整、バーンアウトと回復、受容と家族生活 | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/Six-years-ago) |
+| 2024-08-16 | PDAと最も改善しにくい基本的欲求：6年間で学んだこと（PDA and the &quot;Stickiest Basic Need&quot;: what six years taught me） | おすすめ、神経系と脅威反応、要求の低減と環境調整、バーンアウトと回復、受容と家族生活 | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/Six-years-ago) |
 | 2024-08-02 | PDAときょうだい児のメンタルヘルス：短いガイド（PDA, siblings and mental health: a short guide） | おすすめ、きょうだい児と家族の安全 | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/PDA-Siblings-and-Mental-Health-A-Short-Guide) |
 | 2024-07-26 | 励ましが必要な人へ：PDAの親に向けた言葉（A pep talk for tired PDA parents） | 神経系と脅威反応、受容と家族生活 | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/Anyone-need-a-pep-talk%3F) |
 | 2024-07-19 | PDA児を支援する12の環境調整（How to support a PDA child: 12 accommodations explained） | おすすめ、要求の低減と環境調整 | 日本語概要あり（原文未照合） | [原文](https://www.atpeaceparents.com/blog/12-Accommodations-For-PDA-Children-and-Teens) |
