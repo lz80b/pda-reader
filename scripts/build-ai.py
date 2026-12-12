@@ -10,6 +10,8 @@ Outputs (under the repository root):
   ai/guide.md, ai/guide.html
   ai/catalog.md, ai/catalog.html
   ai/topics/<theme>.md, ai/topics/<theme>.html
+  ai/init-prompt.txt          (from templates/chatgpt-init.template.md)
+  data/themes.json            (theme definitions for the human UI)
 
 Single source of truth: data/articles.json. THEMES below only maps existing
 tags to themes; it holds no article data. Every URL in the output is built
@@ -276,6 +278,34 @@ def topic_blocks(slug: str, title: str, desc: str, articles: list[dict], total: 
     return blocks
 
 
+INIT_TEMPLATE = REPO / "templates" / "chatgpt-init.template.md"
+
+
+def init_prompt_text(base: str) -> str:
+    """Fill the ChatGPT/Claude init prompt template from THEMES and base URL.
+
+    The template holds no theme names or theme URLs; they come from THEMES here.
+    """
+    template = INIT_TEMPLATE.read_text(encoding="utf-8")
+    theme_lines = "\n".join(
+        f"- {title}：{base}ai/topics/{slug}.md" for slug, title, _d, _m in THEMES
+    )
+    text = (template
+            .replace("{{THEME_INDEX_LIST}}", theme_lines)
+            .replace("{{THEME_COUNT}}", str(len(THEMES)))
+            .replace("{{BASE_URL}}", base))
+    leftover = [p for p in ("{{", "}}") if p in text]
+    if leftover:
+        sys.exit(f"init prompt template has unfilled placeholders: {leftover}")
+    return text
+
+
+def themes_json() -> str:
+    """Theme definitions for the human-facing UI (same THEMES as above)."""
+    data = [{"slug": s, "title": t, "description": d, "tags": m} for s, t, d, m in THEMES]
+    return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+
+
 def write(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as f:
@@ -352,6 +382,12 @@ def main() -> None:
         ("p", L("llms.txt", base + "llms.txt")),
     ]
     write(REPO / "ai" / "index.html", render_html(idx, "PDA日本語リーダー：AI向け資料"))
+
+    # ChatGPT/Claude init prompt (generated; do not edit the output by hand)
+    write(REPO / "ai" / "init-prompt.txt", init_prompt_text(base))
+
+    # theme definitions for the human UI
+    write(REPO / "data" / "themes.json", themes_json())
 
     uncategorized = [a for a in articles if not theme_slugs_for(a)]
     print(f"articles: {total}")

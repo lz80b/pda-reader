@@ -24,6 +24,9 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 | `ai/catalog.md` / `ai/catalog.html` | 全記事の簡潔な索引（110件、概要なし） |
 | `ai/topics/*.md` / `*.html` | テーマ別索引（14テーマ、概要つき） |
 | `ai/index.html` | AI向け資料のHTML版の入口（スクリプトなし） |
+| `ai/init-prompt.txt` | ChatGPT/Claudeに渡す初期化プロンプト（生成物。手で直さない） |
+| `templates/chatgpt-init.template.md` | 初期化プロンプトのテンプレート。テーマ名・URLは `build-ai.py` が `THEMES` とBASE_URLから埋める |
+| `data/themes.json` | テーマ定義（`THEMES` から生成）。人間向けUIのテーマ絞り込みに使う |
 
 ## 記事データについて
 
@@ -34,7 +37,7 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 
 ## AI向けファイル
 
-利用者のChatGPTやClaudeを、PDA専門の文献探索・読解アシスタントとして使うための静的ファイルです。トップページの「ChatGPTでPDAについて調べる」「Claudeで…」ボタンや「導入プロンプトをコピー」から、このファイルを参照する指示が渡されます。
+利用者のChatGPTやClaudeを、PDA専門の文献探索・読解アシスタントとして使うための静的ファイルです。トップページの「ChatGPTでPDA Readerを使う」「ClaudeでPDA Readerを使う」ボタンや「初期化プロンプトをコピーする」から、生成済みの初期化プロンプト（`ai/init-prompt.txt`）が渡されます。
 
 - **入口**: `llms.txt`。最初に `ai/guide.md` を読むよう案内しています。
 - **利用指針**: `ai/guide.md`。推薦は3〜5件、概要は原文未照合であることを明示、取得できない情報は推測しない、などを定めています。
@@ -48,7 +51,7 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 python3 scripts/build-ai.py --base-url https://<owner>.github.io/<repo>/
 ```
 
-`--base-url` に公開先のURLを渡すと、ファイル内のURLがすべてそのURLから組み立てられます。アカウント名は、スクリプトにもファイルにもハードコードしていません。テーマの分類は `scripts/build-ai.py` 内の `THEMES` にある対応表で決めています。タグの追加や変更があったら、この表も見直してください。
+`--base-url` に公開先のURLを渡すと、ファイル内のURLがすべてそのURLから組み立てられます。アカウント名は、スクリプトにもファイルにもハードコードしていません。テーマの分類は `scripts/build-ai.py` 内の `THEMES` にある対応表で決めています。テーマ名・説明・タグはここが唯一の定義で、`ai/topics/`、`llms.txt`、初期化プロンプト、`data/themes.json` はすべてここから生成されます。タグの追加や変更があったら、この表も見直してください。
 
 ## ローカルで動かす
 
