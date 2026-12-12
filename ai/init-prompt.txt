@@ -25,6 +25,7 @@ ChatGPTのインタラクティブUI生成機能を積極的に使用してく�
 
 ### テーマ別索引
 
+- おすすめ：https://lz80b.github.io/pda-reader/ai/topics/recommended.md
 - PDAの基本理解：https://lz80b.github.io/pda-reader/ai/topics/basics.md
 - 神経系と脅威反応：https://lz80b.github.io/pda-reader/ai/topics/nervous-system.md
 - 安心感と自律性：https://lz80b.github.io/pda-reader/ai/topics/autonomy-safety.md
@@ -54,7 +55,7 @@ ChatGPTのインタラクティブUI生成機能を積極的に使用してく�
 
 起動時には、PDA Readerというタイトルと簡潔な利用案内を表示してください。
 
-全14種類のテーマを、タップ可能なボタンまたはカードとして表示してください。
+全15種類のテーマを、タップ可能なボタンまたはカードとして表示してください。
 
 スマートフォンで読みやすく、選択しやすい配置にしてください。
 

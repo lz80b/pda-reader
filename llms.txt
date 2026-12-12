@@ -10,6 +10,7 @@ At Peace Parents のブログ記事の日本語索引と、PDA専用の用語集
 
 ## テーマ別索引（Markdown）
 
+- [おすすめ](https://lz80b.github.io/pda-reader/ai/topics/recommended.md)
 - [PDAの基本理解](https://lz80b.github.io/pda-reader/ai/topics/basics.md)
 - [神経系と脅威反応](https://lz80b.github.io/pda-reader/ai/topics/nervous-system.md)
 - [安心感と自律性](https://lz80b.github.io/pda-reader/ai/topics/autonomy-safety.md)

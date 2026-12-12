@@ -1,12 +1,20 @@
 [
   {
+    "slug": "recommended",
+    "title": "おすすめ",
+    "description": "最初に読むとよい記事。運営者が選定したもの。",
+    "tags": [],
+    "flag": "featured"
+  },
+  {
     "slug": "basics",
     "title": "PDAの基本理解",
     "description": "PDAという理解の枠組み、用語、概念の入口。",
     "tags": [
       "PDAの理解",
       "パラダイムシフト"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "nervous-system",
@@ -19,7 +27,8 @@
       "神経系の反応",
       "耐性の窓",
       "共同調整"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "autonomy-safety",
@@ -29,7 +38,8 @@
       "主観的な安心感と自律性",
       "自律性と試行",
       "境界線"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "accommodations",
@@ -39,7 +49,8 @@
       "環境調整",
       "要求を下げる",
       "実践としてのストリューイング"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "practical",
@@ -55,7 +66,8 @@
       "ABA",
       "イコライズ",
       "本の紹介"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "meltdown-masking",
@@ -63,7 +75,8 @@
     "description": "急性の反応、マスキング、危機的な興奮への対応。",
     "tags": [
       "マスキング"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "burnout-recovery",
@@ -74,7 +87,8 @@
       "バーンアウトと回復",
       "バーンアウトと生き延び方",
       "負けること"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "acceptance-family",
@@ -84,7 +98,8 @@
       "根本的受容",
       "不安",
       "アイデンティティと言葉"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "siblings",
@@ -92,7 +107,8 @@
     "description": "きょうだい児、生活分離、家族の安全。",
     "tags": [
       "きょうだい"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "school-services",
@@ -103,7 +119,8 @@
       "アドボカシー",
       "アドボカシーと制度の変革",
       "専門家に理解されにくい"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "daily-life",
@@ -116,7 +133,8 @@
       "祝日",
       "休暇",
       "画面時間"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "research-diagnosis",
@@ -127,7 +145,8 @@
       "根拠となる研究",
       "診断",
       "診断と呼び名"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "long-term",
@@ -140,7 +159,8 @@
       "スピリチュアル",
       "マインドフルネス",
       "脱条件づけ"
-    ]
+    ],
+    "flag": null
   },
   {
     "slug": "real-stories",
@@ -150,6 +170,7 @@
       "実話",
       "PDA子育ての歩み",
       "子育ての考え方"
-    ]
+    ],
+    "flag": null
   }
 ]

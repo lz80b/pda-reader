@@ -50,6 +50,7 @@ let articles=[];        // all articles from data/articles.json
 let activeTag=null;     // currently selected tag filter
 let themes=[];         // theme definitions from data/themes.json (generated from build-ai.py THEMES)
 let activeTheme=null;   // currently selected theme slug
+let startedOnRecommended=false;
 let sortOrder='desc';   // 'desc' or 'asc'
 let searchTerm='';      // lowercase search string
 
@@ -73,12 +74,22 @@ async function loadThemes(){
   }catch(e){
     console.error(e);
   }
+  // Start on the recommended view when that theme exists (first load only).
+  if(!startedOnRecommended&&themes.some(t=>t.slug==='recommended')){
+    activeTheme='recommended';
+  }
+  startedOnRecommended=true;
   renderIndex();
 }
 
 function renderThemeChips(){
   const list=$('theme-list');
   list.innerHTML='';
+  const all=document.createElement('button');
+  all.type='button';all.className='chip'+(activeTheme===null?' active':'');
+  all.textContent='すべての記事';
+  all.addEventListener('click',()=>{activeTheme=null;renderIndex();});
+  list.appendChild(all);
   for(const th of themes){
     const b=document.createElement('button');
     b.type='button';b.className='chip'+(activeTheme===th.slug?' active':'');
@@ -91,6 +102,7 @@ function renderThemeChips(){
 function inTheme(a){
   const th=themes.find(t=>t.slug===activeTheme);
   if(!th)return true;
+  if(th.flag)return !!a[th.flag];
   const mapped=new Set(th.tags.map(t=>t.toLowerCase()));
   return a.tags.some(t=>mapped.has(t.toLowerCase()));
 }
@@ -128,8 +140,13 @@ function matches(a){
   return true;
 }
 
+const byFeaturedOrder=(a,b)=>(a.featured_order??9999)-(b.featured_order??9999);
+
 function filtered(){
   const arr=articles.filter(matches);
+  const th=themes.find(t=>t.slug===activeTheme);
+  // Curated themes keep the list order they were given in.
+  if(th&&th.flag==='featured')return arr.sort(byFeaturedOrder);
   return arr.sort((a,b)=>{
     const da=new Date(a.published_at),db=new Date(b.published_at);
     return sortOrder==='desc'?db-da:da-db;
@@ -217,18 +234,23 @@ function renderIndex(){
 
   const feat=$('featured-list');
   feat.innerHTML='';
-  const featured=articles.filter(a=>a.featured&&matches(a));
-  if(featured.length){
-    for(const a of featured)feat.appendChild(card(a));
-  }else{
-    feat.innerHTML='<p class="small">おすすめ記事はありません。</p>';
+  const showFeatured=activeTheme===null;
+  $('featured-label').hidden=!showFeatured;
+  feat.hidden=!showFeatured;
+  const featured=articles.filter(a=>a.featured&&matches(a)).sort(byFeaturedOrder);
+  if(showFeatured){
+    if(featured.length){
+      for(const a of featured)feat.appendChild(card(a));
+    }else{
+      feat.innerHTML='<p class="small">おすすめ記事はありません。</p>';
+    }
   }
 
   const grid=$('article-grid');
   grid.innerHTML='';
   const empty=$('empty-msg');
   // おすすめセクションで既に表示済みの featured 記事は、グリッドから除外して重複を避ける
-  const gridItems=arr.filter(a=>!a.featured);
+  const gridItems=showFeatured?arr.filter(a=>!a.featured):arr;
   if(gridItems.length===0){empty.hidden=false;grid.hidden=true;}
   else{empty.hidden=true;grid.hidden=false;for(const a of gridItems)grid.appendChild(card(a));}
 }

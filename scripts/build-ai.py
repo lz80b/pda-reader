@@ -31,6 +31,9 @@ REPO = Path(__file__).resolve().parent.parent
 
 # (slug, theme title, description, tags mapped to this theme)
 THEMES = [
+    ("recommended", "おすすめ",
+     "最初に読むとよい記事。運営者が選定したもの。",
+     []),
     ("basics", "PDAの基本理解",
      "PDAという理解の枠組み、用語、概念の入口。",
      ["PDAの理解", "パラダイムシフト"]),
@@ -74,6 +77,9 @@ THEMES = [
      "著者や家族の経験に基づく記事。",
      ["実話", "PDA子育ての歩み", "子育ての考え方"]),
 ]
+
+# Themes chosen by an article flag instead of by tags: slug -> flag name.
+THEME_FLAG = {"recommended": "featured"}
 
 STATUS_WITH_SUMMARY = "日本語概要あり（原文未照合）"
 STATUS_INDEX_ONLY = "索引のみ（概要なし・原文未確認）"
@@ -171,7 +177,15 @@ def load_articles() -> list[dict]:
 
 def theme_slugs_for(article: dict) -> list[str]:
     tags = {t.casefold() for t in article["tags"]}
-    return [slug for slug, _t, _d, mapped in THEMES if tags & {m.casefold() for m in mapped}]
+    out = []
+    for slug, _t, _d, mapped in THEMES:
+        flag = THEME_FLAG.get(slug)
+        if flag:
+            if article.get(flag):
+                out.append(slug)
+        elif tags & {m.casefold() for m in mapped}:
+            out.append(slug)
+    return out
 
 
 def theme_title(slug: str) -> str:
@@ -253,8 +267,15 @@ def catalog_blocks(articles: list[dict], base: str) -> list:
     ]
 
 
+def theme_order(slug: str, articles: list[dict]) -> list[dict]:
+    """Flag-based themes keep their curated order; others are newest first."""
+    if THEME_FLAG.get(slug) == "featured":
+        return sorted(articles, key=lambda a: a["featured_order"])
+    return sorted_newest_first(articles)
+
+
 def topic_blocks(slug: str, title: str, desc: str, articles: list[dict], total: int, base: str) -> list:
-    items = sorted_newest_first(articles)
+    items = theme_order(slug, articles)
     blocks: list = [
         ("h1", f"テーマ別索引：{title}"),
         ("p", desc),
@@ -302,7 +323,8 @@ def init_prompt_text(base: str) -> str:
 
 def themes_json() -> str:
     """Theme definitions for the human-facing UI (same THEMES as above)."""
-    data = [{"slug": s, "title": t, "description": d, "tags": m} for s, t, d, m in THEMES]
+    data = [{"slug": s, "title": t, "description": d, "tags": m, "flag": THEME_FLAG.get(s)}
+            for s, t, d, m in THEMES]
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 
