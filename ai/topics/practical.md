@@ -66,32 +66,35 @@
 
 概要（索引用・原文未照合）：不登校からの復学や、学校再開後のPDA児をどう支えるかを解説する。「聖なる一時停止（Sacred Pause）」をどう活用するか。不登校・学校との関係を扱う実践記事。
 
-## The choice point at the heart of PDA parenting
+## 活性化させるか、配慮するか：朝の選択
 
 - 公開日：2026-06-12
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：The choice point at the heart of PDA parenting
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、burnout & recovery、equalizing、sacred pause、understanding pda、window of tolerance
 - [原文を開く](https://www.atpeaceparents.com/blog/activate-or-accommodate-pda-parenting)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもに対して、親は「活性化させるか、配慮するか」の選択を日々しているという考え方を紹介します。朝の忙しい場面で、弟の要求にどう応えたかを例に、教えたり正したりする関わりは神経系の緊張を高めるため、要求を下げて配慮する方が変化を生むと説明しています。
 
-## What my son&#39;s Minecraft world revealed about PDA burnout
+## マインクラフトでバーンアウトを乗り越えた：父親の仮説
 
 - 公開日：2026-05-29
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What my son&#39;s Minecraft world revealed about PDA burnout
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、burnout、burnout & recovery、co-regulation、equalizing、nervous system safety、play、therapeutic play
 - [原文を開く](https://www.atpeaceparents.com/blog/pda-burnout-recovery-minecraft)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：夫が、弟がバーンアウトの時期にマインクラフトで遊んだことが、実生活での回復を後押ししたのではないかという仮説を書いています。子どもの興味に寄り添う関わりが、現実の回復につながったと考えています。
 
-## I lost my patience with my PDA sons. Here&#39;s what I did next.
+## 昨日の失敗と修復：神経系に配慮する子育て
 
 - 公開日：2026-05-08
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：I lost my patience with my PDA sons. Here&#39;s what I did next.
+- 状態：日本語概要あり（原文未照合）
 - タグ：de-escalating、equalizing、long game parenting、parenting mindset、pda parenting journey、window of tolerance
 - [原文を開く](https://www.atpeaceparents.com/blog/i-got-it-wrong-yesterday-pda-parenting-nervous-system)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：筆者が、登校の車内で息子に宿題のことを聞いてしまい、息子を傷つけた経験を振り返ります。その後、一緒に調べる、読書の期限を柔軟にするなどの支援を行い、翌朝の関わりで修復できたことを書いています。完璧でなくてもよいと伝えています。
 
 ## PDA児に境界線を設定してよい
 
@@ -103,14 +106,15 @@
 
 概要（索引用・原文未照合）：PDA児との関係で保護者が境界線を設定することの重要性を説く。自分の許容範囲を明確にしつつ、子どもの自律性をどう尊重するか。境界線の設定が家族全体の安全と安心にどうつながるかを、保護者の視点から伝える記事。
 
-## Frustration tolerance and PDA: what it actually looks like
+## フラストレーション耐性とPDA：トランプ遊びから考える
 
 - 公開日：2026-01-30
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Frustration tolerance and PDA: what it actually looks like
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、burnout & recovery、nervous system & pda、play、therapeutic play、window of tolerance
 - [原文を開く](https://www.atpeaceparents.com/blog/understanding_frustration_tolerance_and_PDA)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：専門家がよく言う「フラストレーション耐性」は、PDAの子どもには異なる形で育つと述べます。筆者は、弟とのカードゲームで、わざと負けたり、気づかないふりをしたりする関わりを紹介し、将来への不安を手放して今の時間を楽しむことを勧めています。
 
 ## PDAバーンアウトを経験済みの場合、何が変わるか
 
@@ -122,14 +126,15 @@
 
 概要（索引用・原文未照合）：繰り返しバーンアウトを経験する家族が、二回目以降にどう異なる対応を取れるかを解説する。過去の経験をどう活かし、より早く回復に向かうか。バーンアウトと回復の実践記事。
 
-## Why teaching in the moment backfires with PDA children
+## 一番小さくて、一番難しい変化：教えるのをやめて聞く
 
 - 公開日：2025-07-18
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why teaching in the moment backfires with PDA children
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、parenting mindset、practical tools、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/The-smallest-hardest-shift)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：つながりの瞬間に、教えたり解決しようとしたりする衝動を抑え、子どもの話をただ聞くことが、関係を守る小さくて難しい変化だと述べます。ブランコでの10歳の息子との会話を例に、具体的な関わり方を紹介しています。
 
 ## PDA子育ての戦略：聖なる一時停止（Sacred Pause）の解説
 
@@ -151,23 +156,25 @@
 
 概要（索引用・原文未照合）：学校や医療、行政など外部機関に子どもの必要な配慮を求める「アドボカシー」を、保護者自身が消耗せずに続けるための工夫を解説する。境界線の設定や自分の余力を守りつつ、子どもの権利をどう主張するか。親自身のバーンアウト予防と働きかけの両立を目指す記事。
 
-## PDA and regressive play: a pattern worth knowing about
+## 6歳の息子をくるむ：PDAの家庭で見られる退行的な遊び
 
 - 公開日：2025-03-27
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA and regressive play: a pattern worth knowing about
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、burnout、therapeutic play
 - [原文を開く](https://www.atpeaceparents.com/blog/swaddling-my-six-year-old)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：6歳の弟が、赤ちゃんのように布でくるまれることを求めた出来事を紹介します。年齢より幼い遊びや退行的な振る舞いは、PDAの家庭でよく見られるものだと述べています。その時間が、親子の信頼を育む積み重ねになると伝えています。
 
-## PDA and the holidays: four tips that actually help
+## PDAの子どもとの年末年始のヒント
 
 - 公開日：2024-12-05
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA and the holidays: four tips that actually help
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、de-escalating、dropping demands、holidays
 - [原文を開く](https://www.atpeaceparents.com/blog/holiday-tips-for-parenting-a-pdaer)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：祝日は楽しみが多い一方で、刺激や緊張が増え、かんしゃくも起きやすくなると述べます。筆者は、クリスマスイブに息子が早く寝たがった出来事などを紹介し、一般的なやり方が合わない家庭で役立った4つの工夫を挙げています。
 
 ## なぜPDA児は眠れないのか、そして何が実際に役立つか
 
@@ -209,7 +216,7 @@
 
 概要（索引用・原文未照合）：環境調整を始めた直後に、なぜ子どもの様子が一時的に悪く見えることがあるかを解説する。この一時的な悪化をどう受け止め、どう続けるか。実践的対応の記事。
 
-## PDA児を支援する十二の環境調整
+## PDA児を支援する12の環境調整
 
 - 公開日：2024-07-19
 - 英語タイトル：How to support a PDA child: 12 accommodations explained
@@ -217,25 +224,27 @@
 - タグ：要求の低減・環境調整、実践的対応、環境調整の一覧
 - [原文を開く](https://www.atpeaceparents.com/blog/12-Accommodations-For-PDA-Children-and-Teens)
 
-概要（索引用・原文未照合）：PDA児を支援するための十二つの環境調整（accommodation）を具体的に解説する。すぐに試せる工夫がまとまった実践的な記事。
+概要（索引用・原文未照合）：PDA児を支援するための12の環境調整（accommodation）を具体的に解説する。すぐに試せる工夫がまとまった実践的な記事。
 
-## Why you don&#39;t have to correct your PDA child in the moment
+## 夏は目が緑になる？ 訂正しない関わり方
 
 - 公開日：2024-07-12
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why you don&#39;t have to correct your PDA child in the moment
+- 状態：日本語概要あり（原文未照合）
 - タグ：communication、sacred pause
 - [原文を開く](https://www.atpeaceparents.com/blog/Green-eyes-in-the-summer-)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：9歳の息子が「夏は目が緑になる」と言ったとき、事実と違うと訂正したくなった筆者の場面を紹介します。PDAの視点から、正しさを主張するより、子どもに勝たせたり安心を感じさせたりすることが、関係の改善につながると説明しています。
 
-## PDA and occupational therapy: five things that changed everything
+## 感覚処理と作業療法：PDAの子どもに合う関わり方
 
 - 公開日：2024-04-26
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA and occupational therapy: five things that changed everything
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、burnout、nervous system safety、therapeutic play
 - [原文を開く](https://www.atpeaceparents.com/blog/Sensory-Processing,-Occupational-Therapy,-and-PDA)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：一般的な作業療法がPDAの子どもには合わず、逆効果になることもあると述べます。筆者は、数年間にわたる療法の経験から得た5つの教訓を紹介し、療法を行う人にも役立つ視点を伝えています。子どもが選べて自由を感じられる関わりの大切さを書いています。
 
 ## PDA、自律性、そして食事：砂糖でコーティングされた台所の物語
 
@@ -257,32 +266,35 @@
 
 概要（索引用・原文未照合）：PDA児が脅威を感じやすい神経系の特性を踏まえ、主観的な安心感（felt safety）をどう伝えるかを七つの方法で解説する。言葉がけや環境の整え方など、すぐに実践できる安全確保のヒントがまとまった記事。
 
-## PDA screen time: how to figure out what works for your child
+## 画面は良くも悪くもある：子どもをよく観察する
 
 - 公開日：2024-01-19
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA screen time: how to figure out what works for your child
+- 状態：日本語概要あり（原文未照合）
 - タグ：nervous system & pda、parenting mindset、pda parenting journey、sacred pause、screen time
 - [原文を開く](https://www.atpeaceparents.com/blog/Glorious-and-terrible-screens-!)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：画面が子どもを落ち着かせることもあれば、逆に不安定にすることもあると述べます。同じ画面でも子どもによって影響が違うため、親が子どもの変化を観察して判断することを勧めています。兄弟が一緒に画面を使って穏やかに過ごした場面も紹介しています。
 
-## What to do when your PDA child constantly corrects you
+## 正される日々の中で：ディフュージョンという関わり方
 
 - 公開日：2024-01-12
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What to do when your PDA child constantly corrects you
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、de-escalating、equalizing、nervous system & pda、parenting mindset、pda parenting journey、sacred pause
 - [原文を開く](https://www.atpeaceparents.com/blog/Skiing-and-Equalizing)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：スキー場で息子が筆者の思い違いを訂正した出来事をきっかけに、PDAの子どもに繰り返し訂正されることの影響を考えます。筆者が実践している「ディフュージョン」（相手の言動にすぐ反応せず、受け流す関わり方）を紹介し、試してみるよう勧めています。
 
-## PDA parenting: learning to trust your intuition
+## 「どうすればいい？」への答え：自分の子どものデータで判断する
 
 - 公開日：2023-11-03
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parenting: learning to trust your intuition
+- 状態：日本語概要あり（原文未照合）
 - タグ：parenting mindset、pda parenting journey、practical tools、radical acceptance
 - [原文を開く](https://www.atpeaceparents.com/blog/But-what-should-I-do-%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「どうすればいいか」という問いに、筆者は正解を示さないと述べます。代わりに、道具や枠組みを使って親自身が子どもの様子を観察し、データを集めることを勧めています。親が自分の判断を取り戻すことが目的だと書いています。
 
 ## スポーツがPDA脅威反応を引き起こすとき
 
@@ -302,40 +314,44 @@
 - タグ：要求の低減・環境調整、実践的対応、経験談
 - [原文を開く](https://www.atpeaceparents.com/blog/accommodate-or-activate-pda-parents)
 
-概要（索引用・原文未照合）：PDA児を前にしたとき、環境を調整するか、子どもを活性化させるか、という日々の選択について語る。どちらを選ぶべきかの判断基準。実践的対応の記事。
+概要（索引用・原文未照合）：PDA児を前にしたとき、環境を調整するか、子どもを活性化させるか、という日々の選択について語る。この選択が日々の場面でどう現れたかを、具体的なやり取りで示す。実践的対応の記事。
 
-## What PDA special interests really teach our kids
+## 特別な興味が、子どもとつながる道になる
 
 - 公開日：2023-08-11
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What PDA special interests really teach our kids
+- 状態：日本語概要あり（原文未照合）
 - タグ：autonomy & experimentation、nervous system & pda、nervous system safety、parenting mindset、pda parenting journey、practical tools、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/Special-Interests-as-a-conduit)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもは特別な興味が長続きしにくく、親にはそれが見えにくいことがあります。筆者は、息子が夢中になっているフットボールを例に、回復期にどのように興味が芽生え、そこから関わりが広がったかを紹介しています。
 
-## What is strewing and why PDA parents need to know
+## ストリューイングとは：PDAの子どものための配慮
 
 - 公開日：2023-07-21
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What is strewing and why PDA parents need to know
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、autonomy & experimentation、felt safety & autonomy、parenting mindset、pda parenting journey、practical tools、real life stories、strewing in action
 - [原文を開く](https://www.atpeaceparents.com/blog/What-is-Strewing-%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「ストリューイング」（ものや場所を用意し、子どもが自分のペースで関われるようにすること）の意味を説明しています。命令的な時間割とは違い、興味を引く物を置いておいて子どもが自分から手に取る形を取ると述べ、PDAの子どもに使える配慮として紹介しています。
 
-## Two words that can change communication with your PDA child
+## 「〜していいよ」という言い方で、会話が変わった
 
 - 公開日：2023-06-23
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Two words that can change communication with your PDA child
+- 状態：日本語概要あり（原文未照合）
 - タグ：co-regulation、communication、equalizing、nervous system & pda、parenting mindset、pda parenting journey、practical tools、real life stories
 - [原文を開く](https://www.atpeaceparents.com/blog/Two-simple-words)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもには命令や直接的な問いかけが脅威と受け取られやすく、会話が始まる前に閉ざされてしまうことがあると述べます。筆者は宣言的言語（Declarative Language）を学び、「〜していいよ」という言い方に変えたところ、子どもが自分から行動を変えた例を紹介しています。
 
-## Why letting your PDA child win every game actually helps
+## PDAの子どもに勝たせることの意味
 
 - 公開日：2023-06-16
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why letting your PDA child win every game actually helps
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、co-regulation、nervous system & pda、parenting mindset、pda parenting journey、play、real life stories
 - [原文を開く](https://www.atpeaceparents.com/blog/The-logic-of-letting-your-child-win)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「負ける練習をさせるべき」という一般的な考え方が、PDAの子どもには逆効果になりうると述べています。筆者は、作業療法の場で大人がわざと負けて子どもが勝つ場面を作った例を紹介し、その中で子どもが運動の目標を楽しみながら達成したことを書いています。勝つ経験が、子どもが挑戦する力を育てるという考え方です。

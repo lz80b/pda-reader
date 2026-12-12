@@ -16,32 +16,35 @@
 
 概要（索引用・原文未照合）：ハロウィンのようなイベントがPDA児にとってどう負担になるか、どう調整すれば楽しめるかを解説する。イベントや行事への参加をどう環境調整するか。季節行事と生活上の困難に関する記事。
 
-## Why holidays are hard for PDA teens, and what helps
+## PDAの10代の子と過ごす休暇
 
 - 公開日：2025-12-05
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why holidays are hard for PDA teens, and what helps
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、dropping demands、holidays、pda parenting journey、radical acceptance、real life stories
 - [原文を開く](https://www.atpeaceparents.com/blog/managing-holidays-with-pda-teen)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの10代の子を育てる家庭では、休暇の伝統が衝突や拒否の原因になることがあると述べます。同サイトの10代向けの専門家が書いた記事で、その理由と、子どもが安心できる関わり方を紹介しています。
 
-## PDA parenting: autonomy, self-compassion, and real life
+## PDAの家庭の一週間：自立と疲れが同時にある日々
 
 - 公開日：2025-06-27
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parenting: autonomy, self-compassion, and real life
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout、co-regulation、school、vacations
 - [原文を開く](https://www.atpeaceparents.com/blog/it-s-been-a-big-week-around-here)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：10歳の息子が2週間の泊まりのキャンプに出かけ、自立へ向けて大きな一歩を踏み出した一方で、別の子がバーンアウトの兆しを見せていた慌ただしい一週間を書いています。親が自分を思いやりながら、静けさを見つけようとする様子を伝えています。
 
-## PDA and the holidays: four tips that actually help
+## PDAの子どもとの年末年始のヒント
 
 - 公開日：2024-12-05
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA and the holidays: four tips that actually help
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、de-escalating、dropping demands、holidays
 - [原文を開く](https://www.atpeaceparents.com/blog/holiday-tips-for-parenting-a-pdaer)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：祝日は楽しみが多い一方で、刺激や緊張が増え、かんしゃくも起きやすくなると述べます。筆者は、クリスマスイブに息子が早く寝たがった出来事などを紹介し、一般的なやり方が合わない家庭で役立った4つの工夫を挙げています。
 
 ## なぜPDA児は眠れないのか、そして何が実際に役立つか
 
@@ -73,14 +76,15 @@
 
 概要（索引用・原文未照合）：PDA児の食事の困難に四年間向き合い、著者が何を学び、どう手放してきたかを語る。食事への執着をどう手放し、子どもの自律性をどう尊重するか。食事の生活上の困難に関する経験談。
 
-## PDA screen time: how to figure out what works for your child
+## 画面は良くも悪くもある：子どもをよく観察する
 
 - 公開日：2024-01-19
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA screen time: how to figure out what works for your child
+- 状態：日本語概要あり（原文未照合）
 - タグ：nervous system & pda、parenting mindset、pda parenting journey、sacred pause、screen time
 - [原文を開く](https://www.atpeaceparents.com/blog/Glorious-and-terrible-screens-!)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：画面が子どもを落ち着かせることもあれば、逆に不安定にすることもあると述べます。同じ画面でも子どもによって影響が違うため、親が子どもの変化を観察して判断することを勧めています。兄弟が一緒に画面を使って穏やかに過ごした場面も紹介しています。
 
 ## PDAと休暇：興奮が耐え難くなるとき
 
@@ -102,11 +106,12 @@
 
 概要（索引用・原文未照合）：PDA児が朝食を食べられなかった状況を、どう「安全を示す」ことで改善したかを語る。食事の場での脅威をどう減らし、どう安心感を与えるか。食事の生活上の困難に関する経験談。
 
-## What radical acceptance gave me as a PDA parent
+## ラディカル・アクセプタンス：ありのままを受け入れる
 
 - 公開日：2023-06-30
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What radical acceptance gave me as a PDA parent
+- 状態：日本語概要あり（原文未照合）
 - タグ：equalizing、felt safety & autonomy、nervous system & pda、parenting mindset、pda parenting journey、radical acceptance、real life stories、vacations
 - [原文を開く](https://www.atpeaceparents.com/blog/Peeling-Bananas-and-Radical-Acceptance)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：家族旅行の前日、息子が体を揺らして興奮を表す様子を見て、以前なら不安に感じた場面を受け止められるようになった筆者の経験を書いています。子どもが体で感情を表しているのだと理解できるようになったことが、親子の関係を変えたと述べています。

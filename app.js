@@ -86,21 +86,21 @@ function renderChips(){
   }
 }
 
-function filtered(){
-  let arr=articles;
+function matches(a){
+  if(activeTag&&!a.tags.includes(activeTag))return false;
   if(searchTerm){
-    const q=searchTerm;
-    arr=arr.filter(a=>{
-      const hay=(a.title_ja+' '+a.title_en+' '+a.summary_ja+' '+a.tags.join(' ')).toLowerCase();
-      return hay.includes(q);
-    });
+    const hay=(a.title_ja+' '+a.title_en+' '+a.summary_ja+' '+a.tags.join(' ')).toLowerCase();
+    if(!hay.includes(searchTerm))return false;
   }
-  if(activeTag)arr=arr.filter(a=>a.tags.includes(activeTag));
-  arr=[...arr].sort((a,b)=>{
+  return true;
+}
+
+function filtered(){
+  const arr=articles.filter(matches);
+  return arr.sort((a,b)=>{
     const da=new Date(a.published_at),db=new Date(b.published_at);
     return sortOrder==='desc'?db-da:da-db;
   });
-  return arr;
 }
 
 function dateStr(iso){
@@ -139,8 +139,10 @@ function card(a){
   const tagsHtml=a.tags.map(t=>`<span>${escapeHtml(t)}</span>`).join('');
   const prompt=buildPrompt(a);
   const q=encodeURIComponent(prompt);
+  const badge='<span class="badge ja">日本語の索引用概要（原文未照合）</span>';
   el.innerHTML=`
     <div class="kicker">${escapeHtml(a.source)}</div>
+    ${badge}
     <h3>${escapeHtml(a.title_ja)}</h3>
     <div class="title-en">${escapeHtml(a.title_en)}</div>
     <div class="meta">${meta}</div>
@@ -181,7 +183,7 @@ function renderIndex(){
 
   const feat=$('featured-list');
   feat.innerHTML='';
-  const featured=articles.filter(a=>a.featured&&(!activeTag||a.tags.includes(activeTag))&&(!searchTerm||(a.title_ja+' '+a.title_en+' '+a.summary_ja+' '+a.tags.join(' ')).toLowerCase().includes(searchTerm)));
+  const featured=articles.filter(a=>a.featured&&matches(a));
   if(featured.length){
     for(const a of featured)feat.appendChild(card(a));
   }else{

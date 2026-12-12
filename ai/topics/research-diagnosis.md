@@ -26,14 +26,15 @@
 
 概要（索引用・原文未照合）：ミシガン大学で行われたPDAに関する研究の結果を、著者が解説する。医学的・研究的知見に基づくPDAの理解。研究・医学的知見の記事。
 
-## How finding one other PDA parent changed everything
+## 同じ経験を持つ親とのつながり
 
 - 公開日：2025-05-29
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：How finding one other PDA parent changed everything
+- 状態：日本語概要あり（原文未照合）
 - タグ：advocacy、burnout、diagnosis
 - [原文を開く](https://www.atpeaceparents.com/blog/a-space-for-us)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもを育てる別の母親と出会い、支え合う関係を築いた筆者の経験を紹介します。その関係から生まれたことにも触れながら、同じ立場の親が味方になれること、そして自分の直感を取り戻せることを伝えています。
 
 ## 診断がなくてもPDAレンズを使い始めた理由
 
@@ -45,29 +46,32 @@
 
 概要（索引用・原文未照合）：正式な診断を受けていなくても、PDAという枠組みを子どもの理解に取り入れることの意味を、著者の経験に基づいて語る。診断にとらわれず子どものニーズにどう向き合うか。PDAの基本的な理解を広げる記事。
 
-## Why PDA families deserve better than what the system offers
+## 2025年に向けたAt Peace Parentsのビジョン
 
 - 公開日：2024-12-12
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why PDA families deserve better than what the system offers
+- 状態：日本語概要あり（原文未照合）
 - タグ：aba、evidence base、research
 - [原文を開く](https://www.atpeaceparents.com/blog/moving-into-2025-with-a-clear-vision)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの家族は、理解されず、逆効果の方法を勧められやすいと述べます。筆者は、At Peace Parentsが目指す方向と、PDAに関する研究の現状を紹介し、なぜそれが家族にとって大切なのかを説明しています。
 
-## Trusting your instincts as a PDA parent
+## 自分の直感を信じ直す：PDAの親へ
 
 - 公開日：2024-08-29
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Trusting your instincts as a PDA parent
+- 状態：日本語概要あり（原文未照合）
 - タグ：advocacy、co-regulation、evidence base、trusting your intuition
 - [原文を開く](https://www.atpeaceparents.com/blog/trusting-yourself-again)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：長く「間違っている」と言われ続けた親は、自分の判断を信じにくくなりがちです。筆者は、保育者の集まりで見えてきたことと、ポッドキャストの回を紹介しながら、PDAの子どもを最もよく見ている親の直感は、実は正確なことが多いと伝えています。
 
-## Are all PDA children autistic? Here is what we know
+## PDAの子どもは全員自閉症なのか
 
 - 公開日：2023-06-09
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Are all PDA children autistic? Here is what we know
+- 状態：日本語概要あり（原文未照合）
 - タグ：advocacy、diagnosis & labels、identity & language、paradigm shift、parenting mindset、radical acceptance、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/Are-all-PDA-Children-also-Autistic%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもの多くは自閉症の特性も持つと筆者は述べますが、全員がそうだとは言い切れないとしています。配慮を始めると子どもがマスキングをやめ、自閉的な特徴が見えやすくなる例があるとも書いています。診断名よりも、コミュニケーションや安心感を支える配慮が役立つという立場です。

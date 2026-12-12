@@ -26,11 +26,12 @@
 
 概要（索引用・原文未照合）：PDA児のメルトダウンが「突然」に見える背後にある、蓄積されたストレスと脅威反応を解説する。兆候をどう見逃さず、どう対応するか。メルトダウンや暴力・危機的な興奮状態への対応に関する記事。
 
-## PDA parent blame: why you see the hardest behavior
+## 家では一番大変になるのは、家族を一番信頼しているから
 
 - 公開日：2024-03-22
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parent blame: why you see the hardest behavior
+- 状態：日本語概要あり（原文未照合）
 - タグ：masking、nervous system responses、nervous system safety
 - [原文を開く](https://www.atpeaceparents.com/blog/Safest-of-the-Safe)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：他の人の前では問題が少ないのに、家庭で最も強く出るのは、子どもが家族を一番安心できる相手と感じているからだと述べます。筆者は、親が自分を責めすぎないよう、家庭が「最も安全な場所」として子どもを支えていることを伝えています。

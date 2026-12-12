@@ -46,14 +46,15 @@
 
 概要（索引用・原文未照合）：PDA児との関係で保護者が境界線を設定することの重要性を説く。自分の許容範囲を明確にしつつ、子どもの自律性をどう尊重するか。境界線の設定が家族全体の安全と安心にどうつながるかを、保護者の視点から伝える記事。
 
-## What to do when your PDA child won&#39;t leave the house
+## 体が外出を許さない時
 
 - 公開日：2025-07-11
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What to do when your PDA child won&#39;t leave the house
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、felt safety & autonomy、long game parenting、nervous system & pda
 - [原文を開く](https://www.atpeaceparents.com/blog/My-body-won't-let-me)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：休暇中、6歳の弟が「行きたくない」と言って外出できなかった出来事を書いています。反抗ではなく、神経系が安全を感じられないためだと説明しています。その日は無理をせず、後に浜辺で少し過ごせたことも紹介しています。
 
 ## PDAと共同調整：保護者の存在がすべてを変える
 
@@ -95,29 +96,32 @@
 
 概要（索引用・原文未照合）：PDA児が朝食を食べられなかった状況を、どう「安全を示す」ことで改善したかを語る。食事の場での脅威をどう減らし、どう安心感を与えるか。食事の生活上の困難に関する経験談。
 
-## What PDA special interests really teach our kids
+## 特別な興味が、子どもとつながる道になる
 
 - 公開日：2023-08-11
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What PDA special interests really teach our kids
+- 状態：日本語概要あり（原文未照合）
 - タグ：autonomy & experimentation、nervous system & pda、nervous system safety、parenting mindset、pda parenting journey、practical tools、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/Special-Interests-as-a-conduit)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもは特別な興味が長続きしにくく、親にはそれが見えにくいことがあります。筆者は、息子が夢中になっているフットボールを例に、回復期にどのように興味が芽生え、そこから関わりが広がったかを紹介しています。
 
-## What is strewing and why PDA parents need to know
+## ストリューイングとは：PDAの子どものための配慮
 
 - 公開日：2023-07-21
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What is strewing and why PDA parents need to know
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、autonomy & experimentation、felt safety & autonomy、parenting mindset、pda parenting journey、practical tools、real life stories、strewing in action
 - [原文を開く](https://www.atpeaceparents.com/blog/What-is-Strewing-%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「ストリューイング」（ものや場所を用意し、子どもが自分のペースで関われるようにすること）の意味を説明しています。命令的な時間割とは違い、興味を引く物を置いておいて子どもが自分から手に取る形を取ると述べ、PDAの子どもに使える配慮として紹介しています。
 
-## What radical acceptance gave me as a PDA parent
+## ラディカル・アクセプタンス：ありのままを受け入れる
 
 - 公開日：2023-06-30
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What radical acceptance gave me as a PDA parent
+- 状態：日本語概要あり（原文未照合）
 - タグ：equalizing、felt safety & autonomy、nervous system & pda、parenting mindset、pda parenting journey、radical acceptance、real life stories、vacations
 - [原文を開く](https://www.atpeaceparents.com/blog/Peeling-Bananas-and-Radical-Acceptance)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：家族旅行の前日、息子が体を揺らして興奮を表す様子を見て、以前なら不安に感じた場面を受け止められるようになった筆者の経験を書いています。子どもが体で感情を表しているのだと理解できるようになったことが、親子の関係を変えたと述べています。

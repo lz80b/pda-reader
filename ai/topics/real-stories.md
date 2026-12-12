@@ -6,23 +6,25 @@
 
 [全記事索引](https://lz80b.github.io/pda-reader/ai/catalog.md)
 
-## I lost my patience with my PDA sons. Here&#39;s what I did next.
+## 昨日の失敗と修復：神経系に配慮する子育て
 
 - 公開日：2026-05-08
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：I lost my patience with my PDA sons. Here&#39;s what I did next.
+- 状態：日本語概要あり（原文未照合）
 - タグ：de-escalating、equalizing、long game parenting、parenting mindset、pda parenting journey、window of tolerance
 - [原文を開く](https://www.atpeaceparents.com/blog/i-got-it-wrong-yesterday-pda-parenting-nervous-system)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：筆者が、登校の車内で息子に宿題のことを聞いてしまい、息子を傷つけた経験を振り返ります。その後、一緒に調べる、読書の期限を柔軟にするなどの支援を行い、翌朝の関わりで修復できたことを書いています。完璧でなくてもよいと伝えています。
 
-## Crying in the parking lot: a PDA parenting moment
+## 自分を責めてしまう日に
 
 - 公開日：2026-03-06
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Crying in the parking lot: a PDA parenting moment
+- 状態：日本語概要あり（原文未照合）
 - タグ：long game parenting、parenting mindset、pda parenting journey
 - [原文を開く](https://www.atpeaceparents.com/blog/ive-been-beating-myself-up-lately)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子を育てていると、はっきりした理由もなく悲しさや無力感に襲われる日があります。筆者は、息子の回復が続く中で、ジムの駐車場で涙した日の気持ちを振り返り、疲れや不完全さも含めて自分を受け入れようと呼びかけています。
 
 ## PDAバーンアウト回復と、重要な小さな瞬間
 
@@ -34,41 +36,45 @@
 
 概要（索引用・原文未照合）：バーンアウトからの回復において、大きな変化よりも小さな瞬間の積み重ねがどう重要かを語る。回復の兆しをどう見逃さずに捉えるか。バーンアウトと回復のテーマを扱う経験談。
 
-## PDA meltdowns don&#39;t mean you&#39;re doing it wrong
+## かんしゃくは敵ではない：神経系からの信号として見る
 
 - 公開日：2026-01-16
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA meltdowns don&#39;t mean you&#39;re doing it wrong
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、long game parenting、parenting mindset、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/pda-meltdowns-are-not-the-enemy)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どものかんしゃくは、親にとって消耗が大きく、対応を間違えているのではと不安になりやすいものです。筆者は、かんしゃくは子どもの内面にある要求や、自律を失った感覚のサインでもあると説明し、親の対応だけが原因ではないと伝えています。
 
-## PDA parenting and the unexpected gifts of losing control
+## 11歳の誕生日と、PDAの親としての変化
 
 - 公開日：2026-01-09
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parenting and the unexpected gifts of losing control
+- 状態：日本語概要あり（原文未照合）
 - タグ：finding meaning、parenting mindset、pda parenting journey
 - [原文を開く](https://www.atpeaceparents.com/blog/pda-birthdays-and-owls)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：息子の11歳の誕生日をきっかけに、筆者は出産時の思い出と、11年間にわたるPDAの子育ての中で親として変わってきた過程を振り返ります。コントロールを手放すことで得られる自由について書いています。
 
-## Why your PDA child won&#39;t go outside, and what to do
+## PDAの子どもが外に出たがらない時
 
 - 公開日：2026-01-02
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why your PDA child won&#39;t go outside, and what to do
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、long game parenting、pda parenting journey、window of tolerance
 - [原文を開く](https://www.atpeaceparents.com/blog/when-your-pda-child-wont-get-out-in-nature)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：外へ誘うほど子どもが拒む理由を、冬の湖の氷の厚さを確かめに行った息子の例から説明します。外に出ることを強く勧めるより、安心と受容を長い時間をかけて育てることが、変化につながると伝えています。
 
-## Why holidays are hard for PDA teens, and what helps
+## PDAの10代の子と過ごす休暇
 
 - 公開日：2025-12-05
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why holidays are hard for PDA teens, and what helps
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、dropping demands、holidays、pda parenting journey、radical acceptance、real life stories
 - [原文を開く](https://www.atpeaceparents.com/blog/managing-holidays-with-pda-teen)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの10代の子を育てる家庭では、休暇の伝統が衝突や拒否の原因になることがあると述べます。同サイトの10代向けの専門家が書いた記事で、その理由と、子どもが安心できる関わり方を紹介しています。
 
 ## PDAの進展が実際にどう見えるか：実話
 
@@ -110,14 +116,15 @@
 
 概要（索引用・原文未照合）：PDAの子育てアプローチに自信を失ったとき、著者が何を頼りに前を向いたかを語る。自己肯定と長期的視点。親の心理に関する記事。
 
-## Why teaching in the moment backfires with PDA children
+## 一番小さくて、一番難しい変化：教えるのをやめて聞く
 
 - 公開日：2025-07-18
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why teaching in the moment backfires with PDA children
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、parenting mindset、practical tools、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/The-smallest-hardest-shift)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：つながりの瞬間に、教えたり解決しようとしたりする衝動を抑え、子どもの話をただ聞くことが、関係を守る小さくて難しい変化だと述べます。ブランコでの10歳の息子との会話を例に、具体的な関わり方を紹介しています。
 
 ## なぜ受容がPDA子育ての最大のハードルなのか
 
@@ -159,14 +166,15 @@
 
 概要（索引用・原文未照合）：理想の家族生活を手放し、現実の家族としてどう生きるかを語る。期待を手放すことで得られる安心と、家族生活の維持に関する記事。親の心理と長期的視点に立った子育てに関連する。
 
-## PDA parenting: you are the expert your child needs
+## 外部の専門家より、親が持つ専門性
 
 - 公開日：2024-04-12
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parenting: you are the expert your child needs
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & survival、misunderstood by professionals、nervous system logic、paradigm shift、pda parenting journey
 - [原文を開く](https://www.atpeaceparents.com/blog/You-are-the-expert)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：息子のバーンアウトの時期に、筆者は多くの専門家を探したものの、しっくりこなかった経験を書いています。そのうえで、子どもの神経系の読み取り方を身につければ、親自身が家族にとっての判断を任せられる専門家になれると伝えています。
 
 ## PDAと食事：四年間の手放すことの学び
 
@@ -188,32 +196,35 @@
 
 概要（索引用・原文未照合）：PDAを知る前に子育てしてきた自分を、どう許し、どう前を向くかを語る。過去への後悔と、これからの受容。親の心理と受容に関する記事。
 
-## PDA screen time: how to figure out what works for your child
+## 画面は良くも悪くもある：子どもをよく観察する
 
 - 公開日：2024-01-19
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA screen time: how to figure out what works for your child
+- 状態：日本語概要あり（原文未照合）
 - タグ：nervous system & pda、parenting mindset、pda parenting journey、sacred pause、screen time
 - [原文を開く](https://www.atpeaceparents.com/blog/Glorious-and-terrible-screens-!)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：画面が子どもを落ち着かせることもあれば、逆に不安定にすることもあると述べます。同じ画面でも子どもによって影響が違うため、親が子どもの変化を観察して判断することを勧めています。兄弟が一緒に画面を使って穏やかに過ごした場面も紹介しています。
 
-## What to do when your PDA child constantly corrects you
+## 正される日々の中で：ディフュージョンという関わり方
 
 - 公開日：2024-01-12
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What to do when your PDA child constantly corrects you
+- 状態：日本語概要あり（原文未照合）
 - タグ：burnout & recovery、de-escalating、equalizing、nervous system & pda、parenting mindset、pda parenting journey、sacred pause
 - [原文を開く](https://www.atpeaceparents.com/blog/Skiing-and-Equalizing)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：スキー場で息子が筆者の思い違いを訂正した出来事をきっかけに、PDAの子どもに繰り返し訂正されることの影響を考えます。筆者が実践している「ディフュージョン」（相手の言動にすぐ反応せず、受け流す関わり方）を紹介し、試してみるよう勧めています。
 
-## PDA parent isolation: a confession about wanting company
+## PDAの子育てで感じる孤独と、打ち明けること
 
 - 公開日：2023-12-08
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parent isolation: a confession about wanting company
+- 状態：日本語概要あり（原文未照合）
 - タグ：finding meaning、radical acceptance、real life stories、trusting your intuition
 - [原文を開く](https://www.atpeaceparents.com/blog/Secret-confessions)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：友人の赤ちゃんがNICUに入院していた時期に、筆者が抱いた内面の気持ちを振り返る記事です。その体験を通して、PDAの子育てで抱えやすい孤独や、自分の内面と向き合うことの意味を考えています。
 
 ## なぜきょうだいの誕生日がPDA児にとって難しいのか
 
@@ -235,14 +246,15 @@
 
 概要（索引用・原文未照合）：休暇やイベントシーズンがPDA児にとってどう過剰な興奮とストレスになるか、どう対処するかを語る。家族でどう過ごすか。季節行事と生活上の困難に関する記事。
 
-## PDA parenting: learning to trust your intuition
+## 「どうすればいい？」への答え：自分の子どものデータで判断する
 
 - 公開日：2023-11-03
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：PDA parenting: learning to trust your intuition
+- 状態：日本語概要あり（原文未照合）
 - タグ：parenting mindset、pda parenting journey、practical tools、radical acceptance
 - [原文を開く](https://www.atpeaceparents.com/blog/But-what-should-I-do-%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「どうすればいいか」という問いに、筆者は正解を示さないと述べます。代わりに、道具や枠組みを使って親自身が子どもの様子を観察し、データを集めることを勧めています。親が自分の判断を取り戻すことが目的だと書いています。
 
 ## スポーツがPDA脅威反応を引き起こすとき
 
@@ -262,7 +274,7 @@
 - タグ：要求の低減・環境調整、実践的対応、経験談
 - [原文を開く](https://www.atpeaceparents.com/blog/accommodate-or-activate-pda-parents)
 
-概要（索引用・原文未照合）：PDA児を前にしたとき、環境を調整するか、子どもを活性化させるか、という日々の選択について語る。どちらを選ぶべきかの判断基準。実践的対応の記事。
+概要（索引用・原文未照合）：PDA児を前にしたとき、環境を調整するか、子どもを活性化させるか、という日々の選択について語る。この選択が日々の場面でどう現れたかを、具体的なやり取りで示す。実践的対応の記事。
 
 ## 安全を示すこと：わが子の食事を助けたもの
 
@@ -274,92 +286,102 @@
 
 概要（索引用・原文未照合）：PDA児が朝食を食べられなかった状況を、どう「安全を示す」ことで改善したかを語る。食事の場での脅威をどう減らし、どう安心感を与えるか。食事の生活上の困難に関する経験談。
 
-## Why &quot;my body won&#39;t let me&quot; is real for PDA kids
+## PDAの視点で感覚の評価を見直す
 
 - 公開日：2023-08-31
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why &quot;my body won&#39;t let me&quot; is real for PDA kids
+- 状態：日本語概要あり（原文未照合）
 - タグ：nervous system & pda、nervous system safety、paradigm shift、parenting mindset、radical acceptance、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/sensory-evaluations-through-a-pda-lens)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：頭では望んでいても体がついてこない、という子どもの言葉を取り上げます。筆者は、これは不安とは異なり、無意識の脅威の認知が神経系に積み重なって起きるPDAの特徴だと説明しています。感覚の評価や支援も、その視点で見直す必要があると述べています。
 
-## What PDA special interests really teach our kids
+## 特別な興味が、子どもとつながる道になる
 
 - 公開日：2023-08-11
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What PDA special interests really teach our kids
+- 状態：日本語概要あり（原文未照合）
 - タグ：autonomy & experimentation、nervous system & pda、nervous system safety、parenting mindset、pda parenting journey、practical tools、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/Special-Interests-as-a-conduit)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもは特別な興味が長続きしにくく、親にはそれが見えにくいことがあります。筆者は、息子が夢中になっているフットボールを例に、回復期にどのように興味が芽生え、そこから関わりが広がったかを紹介しています。
 
-## Trusting your gut as a PDA parent
+## 神経科学だけではない、親を支えるもの
 
 - 公開日：2023-08-04
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Trusting your gut as a PDA parent
+- 状態：日本語概要あり（原文未照合）
 - タグ：nervous system & pda、parenting mindset、pda parenting journey、radical acceptance、real life stories、spirituality、trusting your intuition
 - [原文を開く](https://www.atpeaceparents.com/blog/A-Woo-Woo-Kind-of-Week)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの親に大切なことは、神経科学の知識だけではないと筆者は述べます。鳥を見かけた出来事や、満月の週に息子が突然大きなかんしゃくを起こした出来事など、説明しにくい経験を振り返っています。目に見えないものを感じ取る感覚が、親が自分の道を信じる支えになると書いています。
 
-## What is strewing and why PDA parents need to know
+## ストリューイングとは：PDAの子どものための配慮
 
 - 公開日：2023-07-21
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What is strewing and why PDA parents need to know
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、autonomy & experimentation、felt safety & autonomy、parenting mindset、pda parenting journey、practical tools、real life stories、strewing in action
 - [原文を開く](https://www.atpeaceparents.com/blog/What-is-Strewing-%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「ストリューイング」（ものや場所を用意し、子どもが自分のペースで関われるようにすること）の意味を説明しています。命令的な時間割とは違い、興味を引く物を置いておいて子どもが自分から手に取る形を取ると述べ、PDAの子どもに使える配慮として紹介しています。
 
-## What radical acceptance gave me as a PDA parent
+## ラディカル・アクセプタンス：ありのままを受け入れる
 
 - 公開日：2023-06-30
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：What radical acceptance gave me as a PDA parent
+- 状態：日本語概要あり（原文未照合）
 - タグ：equalizing、felt safety & autonomy、nervous system & pda、parenting mindset、pda parenting journey、radical acceptance、real life stories、vacations
 - [原文を開く](https://www.atpeaceparents.com/blog/Peeling-Bananas-and-Radical-Acceptance)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：家族旅行の前日、息子が体を揺らして興奮を表す様子を見て、以前なら不安に感じた場面を受け止められるようになった筆者の経験を書いています。子どもが体で感情を表しているのだと理解できるようになったことが、親子の関係を変えたと述べています。
 
-## Two words that can change communication with your PDA child
+## 「〜していいよ」という言い方で、会話が変わった
 
 - 公開日：2023-06-23
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Two words that can change communication with your PDA child
+- 状態：日本語概要あり（原文未照合）
 - タグ：co-regulation、communication、equalizing、nervous system & pda、parenting mindset、pda parenting journey、practical tools、real life stories
 - [原文を開く](https://www.atpeaceparents.com/blog/Two-simple-words)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもには命令や直接的な問いかけが脅威と受け取られやすく、会話が始まる前に閉ざされてしまうことがあると述べます。筆者は宣言的言語（Declarative Language）を学び、「〜していいよ」という言い方に変えたところ、子どもが自分から行動を変えた例を紹介しています。
 
-## Why letting your PDA child win every game actually helps
+## PDAの子どもに勝たせることの意味
 
 - 公開日：2023-06-16
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why letting your PDA child win every game actually helps
+- 状態：日本語概要あり（原文未照合）
 - タグ：accommodations、co-regulation、nervous system & pda、parenting mindset、pda parenting journey、play、real life stories
 - [原文を開く](https://www.atpeaceparents.com/blog/The-logic-of-letting-your-child-win)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：「負ける練習をさせるべき」という一般的な考え方が、PDAの子どもには逆効果になりうると述べています。筆者は、作業療法の場で大人がわざと負けて子どもが勝つ場面を作った例を紹介し、その中で子どもが運動の目標を楽しみながら達成したことを書いています。勝つ経験が、子どもが挑戦する力を育てるという考え方です。
 
-## Are all PDA children autistic? Here is what we know
+## PDAの子どもは全員自閉症なのか
 
 - 公開日：2023-06-09
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Are all PDA children autistic? Here is what we know
+- 状態：日本語概要あり（原文未照合）
 - タグ：advocacy、diagnosis & labels、identity & language、paradigm shift、parenting mindset、radical acceptance、real life stories、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/Are-all-PDA-Children-also-Autistic%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：PDAの子どもの多くは自閉症の特性も持つと筆者は述べますが、全員がそうだとは言い切れないとしています。配慮を始めると子どもがマスキングをやめ、自閉的な特徴が見えやすくなる例があるとも書いています。診断名よりも、コミュニケーションや安心感を支える配慮が役立つという立場です。
 
-## Why therapy works and then stops for PDA children
+## 療法がうまくいかなくなるのはなぜか
 
 - 公開日：2023-05-26
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why therapy works and then stops for PDA children
+- 状態：日本語概要あり（原文未照合）
 - タグ：advocacy & systems change、burnout & recovery、burnout & survival、equalizing、nervous system safety、paradigm shift、parenting mindset、understanding pda
 - [原文を開く](https://www.atpeaceparents.com/blog/To-Therapy-or-Not-to-Therapy%3F)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：療法が一時うまくいった後に、子どもが急に拒んだり不安定になったりする現象を取り上げます。筆者は療法そのものに反対しているわけではないとしつつ、信頼関係ができた後にスキル習得へ進む圧力が、子どもの安心感や自律、つながりを損なうことがあると説明しています。
 
-## Why sensory therapy can backfire without a PDA lens
+## PDAの視点を先に：感覚への配慮より大切なこと
 
 - 公開日：2023-05-19
-- 状態：索引のみ（概要なし・原文未確認）
+- 英語タイトル：Why sensory therapy can backfire without a PDA lens
+- 状態：日本語概要あり（原文未照合）
 - タグ：anxiety、burnout & survival、misunderstood by professionals、pda parenting journey、real life stories、school
 - [原文を開く](https://www.atpeaceparents.com/blog/two-nuggets-from-workshop-to-share-with-you)
 
-概要：未作成。原文を確認してから判断してください。
+概要（索引用・原文未照合）：感覚への配慮（トランポリンや作業療法など）が、PDAの子どもには逆効果になることがあると述べ、まずPDAの視点で子どもを見る意味を説明します。子どもの行動がPDAによるものかどうかは、自律性や神経系への配慮を試して変化を観察することで確かめられると書いています。ワークショップの後に伝えたかった要点をまとめた記事です。
