@@ -11,27 +11,27 @@
 - 公開日：2026-11-06
 - 英語タイトル：What school doesn't see: PDA masking and meltdowns
 - 状態：日本語概要あり（原文未照合）
-- タグ：不登校・学校との関係、マスキング、メルトダウン、学校や医療関係者への働きかけ
+- タグ：イコライズ、マスキング、学校
 - [原文を開く](https://www.atpeaceparents.com/blog/what-school-doesnt-see-pda-masking)
 
 概要（索引用・原文未照合）：学校ではマスキングによって平静を装い、家庭でメルトダウンを起こすPDA児の実態を解説する。学校との連携や理解をどう得るか。不登校・学校との関係に関する記事。
 
-## なぜPDAメルトダウンは突然に起こるように見えるのか
+## PDAバーンアウトからの回復：二歩進み一歩下がる
 
-- 公開日：2024-06-21
-- 英語タイトル：Why PDA meltdowns seem to come out of nowhere
+- 公開日：2026-07-17
+- 英語タイトル：PDA burnout recovery: two steps forward, one back
 - 状態：日本語概要あり（原文未照合）
-- タグ：神経系と脅威反応、メルトダウン、暴力や危機的な興奮状態への対応
-- [原文を開く](https://www.atpeaceparents.com/blog/Father's-Day-wasn't-great)
+- タグ：環境調整、バーンアウト、バーンアウトと回復、イコライズ、マスキング、耐性の窓
+- [原文を開く](https://www.atpeaceparents.com/blog/pda-burnout-recovery-two-steps-forward-one-back)
 
-概要（索引用・原文未照合）：PDA児のメルトダウンが「突然」に見える背後にある、蓄積されたストレスと脅威反応を解説する。兆候をどう見逃さず、どう対応するか。メルトダウンや暴力・危機的な興奮状態への対応に関する記事。
+概要（索引用・原文未照合）：PDA児のバーンアウトからの回復が直線的ではなく、二歩進んで一歩下がる繰り返しであることを、著者の経験に基づいて語る。回復のプロセスをどう捉え、挫折をどう受け止めるか。バーンアウトと回復のテーマを扱う実践的な記事。
 
 ## 家では一番大変になるのは、家族を一番信頼しているから
 
 - 公開日：2024-03-22
 - 英語タイトル：PDA parent blame: why you see the hardest behavior
 - 状態：日本語概要あり（原文未照合）
-- タグ：masking、nervous system responses、nervous system safety
+- タグ：マスキング、神経系の反応、神経系の安全
 - [原文を開く](https://www.atpeaceparents.com/blog/Safest-of-the-Safe)
 
 概要（索引用・原文未照合）：他の人の前では問題が少ないのに、家庭で最も強く出るのは、子どもが家族を一番安心できる相手と感じているからだと述べます。筆者は、親が自分を責めすぎないよう、家庭が「最も安全な場所」として子どもを支えていることを伝えています。
