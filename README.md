@@ -18,6 +18,12 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 | `scripts/collect-articles.py` | ブログ一覧からメタデータを収集（サイトとは独立） |
 | `scripts/merge-articles.py` | 収集結果と手作業の日本語情報を統合して `articles.json` を生成 |
 | `scripts/validate-articles.py` | `articles.json` / `articles_raw.json` の整合性チェック |
+| `scripts/build-ai.py` | `articles.json` から AI向けファイル（`llms.txt`、`ai/`）を生成 |
+| `llms.txt` | AI向けの入口。最初に読む資料へのリンク集 |
+| `ai/guide.md` / `ai/guide.html` | AI向けの利用指針（進め方、読解の方針、注意） |
+| `ai/catalog.md` / `ai/catalog.html` | 全記事の簡潔な索引（110件、概要なし） |
+| `ai/topics/*.md` / `*.html` | テーマ別索引（14テーマ、概要つき） |
+| `ai/index.html` | AI向け資料のHTML版の入口（スクリプトなし） |
 
 ## 記事データについて
 
@@ -25,6 +31,24 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 - `featured: true` の10件が「おすすめ記事」として上部に表示されます。
 - 日本語の概要（`summary_ja`）と日本語タイトルは、原文を確認した52件のみ付いています。残り58件は英語タイトルのみで、概要は空欄です（未確認の内容を書かないため）。画面では「概要は未作成です」と表示されます。
 - 記事本文・全文翻訳は含みません。
+
+## AI向けファイル
+
+利用者のChatGPTやClaudeを、PDA専門の文献探索・読解アシスタントとして使うための静的ファイルです。トップページの「ChatGPTでPDAについて調べる」「Claudeで…」ボタンや「導入プロンプトをコピー」から、このファイルを参照する指示が渡されます。
+
+- **入口**: `llms.txt`。最初に `ai/guide.md` を読むよう案内しています。
+- **利用指針**: `ai/guide.md`。推薦は3〜5件、概要は原文未照合であることを明示、取得できない情報は推測しない、などを定めています。
+- **全記事索引**: `ai/catalog.md`。110件の公開日、タイトル、テーマ、状態、原文URLを一覧にしています。概要は含みません。
+- **テーマ別索引**: `ai/topics/*.md`。概要つきです。1件の記事が複数のテーマに入ることがあります。
+- **HTML版**: `ai/*.html` と `ai/topics/*.html`。AIのWeb取得機能で、Markdownより読み取れる場合に備えた同内容の版です。スクリプトは使いません。
+
+生成元は `data/articles.json` だけです。記事データを二重に管理しないため、AI向けファイルは手で編集せず、次のスクリプトで作り直してください。
+
+```sh
+python3 scripts/build-ai.py --base-url https://<owner>.github.io/<repo>/
+```
+
+`--base-url` に公開先のURLを渡すと、ファイル内のURLがすべてそのURLから組み立てられます。アカウント名は、スクリプトにもファイルにもハードコードしていません。テーマの分類は `scripts/build-ai.py` 内の `THEMES` にある対応表で決めています。タグの追加や変更があったら、この表も見直してください。
 
 ## ローカルで動かす
 
@@ -41,7 +65,10 @@ python3 -m http.server 8000
 python3 scripts/collect-articles.py     # 一覧ページからメタデータを取得 → data/articles_raw.json
 python3 scripts/merge-articles.py      # 既存の日本語情報と統合 → data/articles.json
 python3 scripts/validate-articles.py   # 検証
+python3 scripts/build-ai.py --base-url https://<owner>.github.io/<repo>/   # AI向けファイルを再生成
 ```
+
+`articles.json` を変えたら、`build-ai.py` を実行して `llms.txt` と `ai/` も更新してください。
 
 `collect-articles.py` は公開ブログの一覧ページ（`/blog?page=1〜5`）にアクセスします。頻繁に実行せず、必要なときだけ使ってください。
 `merge-articles.py` は既存の `articles.json` の日本語フィールドを上書きしません。新規記事を追加するときは、原文を確認してから `summary_ja` を手で書いてください。
