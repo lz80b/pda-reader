@@ -10,7 +10,9 @@ Outputs (under the repository root):
   ai/guide.md, ai/guide.html
   ai/catalog.md, ai/catalog.html
   ai/topics/<theme>.md, ai/topics/<theme>.html
-  ai/init-prompt.txt          (from templates/chatgpt-init.template.md)
+  ai/init-prompt-chatgpt.txt  (ChatGPT: user note at top; copy button uses this)
+  ai/init-prompt-claude.txt   (Claude: user note at end)
+  (both from templates/chatgpt-init.template.md)
   data/themes.json            (theme definitions for the human UI)
 
 Single source of truth: data/articles.json. THEMES below only maps existing
@@ -304,18 +306,47 @@ def topic_blocks(slug: str, title: str, desc: str, articles: list[dict], total: 
 INIT_TEMPLATE = REPO / "templates" / "chatgpt-init.template.md"
 
 
+# Notes for the human user, not for the AI. They tell the user to press send,
+# because opening ?q= only fills the input box. The AI is told to skip them.
+USER_NOTE_CHATGPT_TOP = (
+    "【利用者への案内（AIへの指示ではありません）】\n"
+    "この文章は、入力欄に入っているだけでは始まりません。内容を確認して、"
+    "入力欄の右にある送信ボタン（↑のマーク）を押してください。\n"
+    "（AIは、この案内の部分を読み飛ばしてください。）\n"
+    "【案内ここまで】\n\n"
+)
+USER_NOTE_CLAUDE_END = (
+    "\n\n【利用者への案内（AIへの指示ではありません）】\n"
+    "この文章は、入力欄に入っているだけでは始まりません。内容を確認して、"
+    "入力欄の右にある送信ボタン（↑のマーク）を押してください。\n"
+    "（AIは、この案内の部分を読み飛ばしてください。）\n"
+    "【案内ここまで】\n"
+)
+
+
+def init_prompt_chatgpt(base: str) -> str:
+    return USER_NOTE_CHATGPT_TOP + init_prompt_text(base)
+
+
+def init_prompt_claude(base: str) -> str:
+    return init_prompt_text(base) + USER_NOTE_CLAUDE_END
+
+
 def init_prompt_text(base: str) -> str:
     """Fill the ChatGPT/Claude init prompt template from THEMES and base URL.
 
     The template holds no theme names or theme URLs; they come from THEMES here.
     """
     template = INIT_TEMPLATE.read_text(encoding="utf-8")
-    theme_lines = "\n".join(
-        f"- {title}：{base}ai/topics/{slug}.md" for slug, title, _d, _m in THEMES
-    )
+    # Flag-based themes (おすすめ) get their own top-screen item, not a category.
+    recommended = [slug for slug, _t, _d, _m in THEMES if THEME_FLAG.get(slug)]
+    categories = [(slug, title) for slug, title, _d, _m in THEMES if not THEME_FLAG.get(slug)]
+    assert len(recommended) == 1, recommended
+    theme_lines = "\n".join(f"- {title}：{base}ai/topics/{slug}.md" for slug, title in categories)
     text = (template
             .replace("{{THEME_INDEX_LIST}}", theme_lines)
-            .replace("{{THEME_COUNT}}", str(len(THEMES)))
+            .replace("{{THEME_COUNT}}", str(len(categories)))
+            .replace("{{RECOMMENDED_INDEX_URL}}", f"{base}ai/topics/{recommended[0]}.md")
             .replace("{{BASE_URL}}", base))
     leftover = [p for p in ("{{", "}}") if p in text]
     if leftover:
@@ -408,7 +439,8 @@ def main() -> None:
     write(REPO / "ai" / "index.html", render_html(idx, "PDA日本語リーダー：AI向け資料"))
 
     # ChatGPT/Claude init prompt (generated; do not edit the output by hand)
-    write(REPO / "ai" / "init-prompt.txt", init_prompt_text(base))
+    write(REPO / "ai" / "init-prompt-chatgpt.txt", init_prompt_chatgpt(base))
+    write(REPO / "ai" / "init-prompt-claude.txt", init_prompt_claude(base))
 
     # theme definitions for the human UI
     write(REPO / "data" / "themes.json", themes_json())

@@ -24,7 +24,8 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 | `ai/catalog.md` / `ai/catalog.html` | 全記事の簡潔な索引（110件、概要なし） |
 | `ai/topics/*.md` / `*.html` | テーマ別索引（14テーマ、概要つき） |
 | `ai/index.html` | AI向け資料のHTML版の入口（スクリプトなし） |
-| `ai/init-prompt.txt` | ChatGPT/Claudeに渡す初期化プロンプト（生成物。手で直さない） |
+| `ai/init-prompt-chatgpt.txt` | ChatGPTに渡す初期化プロンプト（冒頭に送信ボタンの案内。コピーボタンもこれを使う）（生成物。手で直さない） |
+| `ai/init-prompt-claude.txt` | Claudeに渡す初期化プロンプト（末尾に送信ボタンの案内）（生成物。手で直さない） |
 | `templates/chatgpt-init.template.md` | 初期化プロンプトのテンプレート。テーマ名・URLは `build-ai.py` が `THEMES` とBASE_URLから埋める |
 | `data/themes.json` | テーマ定義（`THEMES` から生成）。人間向けUIのテーマ絞り込みに使う |
 
@@ -37,7 +38,7 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 
 ## AI向けファイル
 
-利用者のChatGPTやClaudeを、PDA専門の文献探索・読解アシスタントとして使うための静的ファイルです。トップページの「ChatGPTでPDA Readerを使う」「ClaudeでPDA Readerを使う」ボタンや「初期化プロンプトをコピーする」から、生成済みの初期化プロンプト（`ai/init-prompt.txt`）が渡されます。
+利用者のChatGPTやClaudeを、PDA専門の文献探索・読解アシスタントとして使うための静的ファイルです。トップページの「ChatGPTでPDA Readerを使う」「ClaudeでPDA Readerを使う」ボタンや「初期化プロンプトをコピーする」から、生成済みの初期化プロンプト（`ai/init-prompt-chatgpt.txt` / `ai/init-prompt-claude.txt`）が渡されます。
 
 - **入口**: `llms.txt`。最初に `ai/guide.md` を読むよう案内しています。
 - **利用指針**: `ai/guide.md`。推薦は3〜5件、概要は原文未照合であることを明示、取得できない情報は推測しない、などを定めています。
