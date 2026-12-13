@@ -8,6 +8,7 @@
 
 ## PDA児との力み合いを減らす方法
 
+- rid：107
 - 公開日：2026-10-30
 - 英語タイトル：How to reduce power struggles with your PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## PDA子育て：ささいなことの中に自律性を見つける
 
+- rid：104
 - 公開日：2026-10-09
 - 英語タイトル：PDA parenting: finding autonomy in the small stuff
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## PDA児に境界線を設定してよい
 
+- rid：90
 - 公開日：2026-04-17
 - 英語タイトル：You are allowed to set boundaries with your PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@
 
 ## 体が外出を許さない時
 
+- rid：70
 - 公開日：2025-07-11
 - 英語タイトル：What to do when your PDA child won&#39;t leave the house
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@
 
 ## 5年前の自分に宛てた手紙
 
+- rid：54
 - 公開日：2025-02-06
 - 英語タイトル：PDA parenting: what I would say to my past self
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@
 
 ## PDA、自律性、そして食事：砂糖でコーティングされた台所の物語
 
+- rid：27
 - 公開日：2024-04-05
 - 英語タイトル：PDA, autonomy, and food: a sugar-coated kitchen story
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@
 
 ## PDAと食事：四年間の手放すことの学び
 
+- rid：24
 - 公開日：2024-03-01
 - 英語タイトル：PDA eating: four years of learning to let go
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@
 
 ## 特別な興味が、子どもとつながる道になる
 
+- rid：9
 - 公開日：2023-08-11
 - 英語タイトル：What PDA special interests really teach our kids
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@
 
 ## ストリューイングとは：PDAの子どものための配慮
 
+- rid：7
 - 公開日：2023-07-21
 - 英語タイトル：What is strewing and why PDA parents need to know
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@
 
 ## ラディカル・アクセプタンス：ありのままを受け入れる
 
+- rid：6
 - 公開日：2023-06-30
 - 英語タイトル：What radical acceptance gave me as a PDA parent
 - 状態：日本語概要あり（原文未照合）

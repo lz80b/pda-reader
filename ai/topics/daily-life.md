@@ -8,6 +8,7 @@
 
 ## ハロウィンをPDA児にとってうまく機能させる方法
 
+- rid：105
 - 公開日：2026-10-16
 - 英語タイトル：How to make Halloween work for a PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## PDAの10代の子と過ごす休暇
 
+- rid：80
 - 公開日：2025-12-05
 - 英語タイトル：Why holidays are hard for PDA teens, and what helps
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## PDAの家庭の一週間：自立と疲れが同時にある日々
 
+- rid：69
 - 公開日：2025-06-27
 - 英語タイトル：PDA parenting: autonomy, self-compassion, and real life
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@
 
 ## きょうだいを再び分けるという難しい決断：PDA児ときょうだいの生活分離
 
+- rid：57
 - 公開日：2025-03-20
 - 英語タイトル：PDA siblings and the hard decision to separate the kids...again
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@
 
 ## PDAバーンアウトから五年：フルサークルの瞬間
 
+- rid：56
 - 公開日：2025-03-13
 - 英語タイトル：Five years after PDA burnout: a full circle moment
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@
 
 ## PDAの子どもとの年末年始のヒント
 
+- rid：49
 - 公開日：2024-12-05
 - 英語タイトル：PDA and the holidays: four tips that actually help
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@
 
 ## なぜPDA児は眠れないのか、そして何が実際に役立つか
 
+- rid：48
 - 公開日：2024-11-28
 - 英語タイトル：Why your PDA child won't sleep and what actually helps
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@
 
 ## PDA、自律性、そして食事：砂糖でコーティングされた台所の物語
 
+- rid：27
 - 公開日：2024-04-05
 - 英語タイトル：PDA, autonomy, and food: a sugar-coated kitchen story
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@
 
 ## PDAと食事：四年間の手放すことの学び
 
+- rid：24
 - 公開日：2024-03-01
 - 英語タイトル：PDA eating: four years of learning to let go
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@
 
 ## 画面は良くも悪くもある：子どもをよく観察する
 
+- rid：20
 - 公開日：2024-01-19
 - 英語タイトル：PDA screen time: how to figure out what works for your child
 - 状態：日本語概要あり（原文未照合）
@@ -108,6 +118,7 @@
 
 ## PDAと休暇：興奮が耐え難くなるとき
 
+- rid：16
 - 公開日：2023-11-10
 - 英語タイトル：PDA and the holidays: when excitement becomes too much
 - 状態：日本語概要あり（原文未照合）
@@ -118,6 +129,7 @@
 
 ## 安全を示すこと：わが子の食事を助けたもの
 
+- rid：11
 - 公開日：2023-09-08
 - 英語タイトル：Signaling safety: what helped my PDA child eat
 - 状態：日本語概要あり（原文未照合）
@@ -128,6 +140,7 @@
 
 ## ラディカル・アクセプタンス：ありのままを受け入れる
 
+- rid：6
 - 公開日：2023-06-30
 - 英語タイトル：What radical acceptance gave me as a PDA parent
 - 状態：日本語概要あり（原文未照合）

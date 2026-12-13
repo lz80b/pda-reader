@@ -8,6 +8,7 @@
 
 ## PDA児の子育てで助けをどう求めるか
 
+- rid：110
 - 公開日：2026-11-20
 - 英語タイトル：How to ask for help when parenting a PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## 学校が見逃すPDAのマスキングとメルトダウン
 
+- rid：108
 - 公開日：2026-11-06
 - 英語タイトル：What school doesn't see: PDA masking and meltdowns
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## PDA児が事実と異なることを言ったときの対応
 
+- rid：106
 - 公開日：2026-10-23
 - 英語タイトル：What to do when your PDA child says something untrue
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@
 
 ## PDA児の子育てが絶え間ない拒絶のように感じるとき
 
+- rid：103
 - 公開日：2026-10-02
 - 英語タイトル：When parenting a PDA child feels like constant rejection
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@
 
 ## PDA児が再び学校に通い始めるとき：役立つ聖なる一時停止
 
+- rid：101
 - 公開日：2026-09-18
 - 英語タイトル：When your PDA child starts school again: the Sacred Pause that helps
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@
 
 ## PDAバーンアウトからの回復：二歩進み一歩下がる
 
+- rid：100
 - 公開日：2026-07-17
 - 英語タイトル：PDA burnout recovery: two steps forward, one back
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@
 
 ## 活性化させるか、配慮するか：朝の選択
 
+- rid：97
 - 公開日：2026-06-12
 - 英語タイトル：The choice point at the heart of PDA parenting
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@
 
 ## マインクラフトでバーンアウトを乗り越えた：父親の仮説
 
+- rid：96
 - 公開日：2026-05-29
 - 英語タイトル：What my son&#39;s Minecraft world revealed about PDA burnout
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@
 
 ## PDAという理解の枠組みが子どもの見え方をどう変えるか
 
+- rid：94
 - 公開日：2026-05-15
 - 英語タイトル：How the PDA lens can change the way you see your child
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@
 
 ## 昨日の失敗と修復：神経系に配慮する子育て
 
+- rid：93
 - 公開日：2026-05-08
 - 英語タイトル：I lost my patience with my PDA sons. Here&#39;s what I did next.
 - 状態：日本語概要あり（原文未照合）
@@ -108,6 +118,7 @@
 
 ## やりたいのに神経系が許さない：PDA児の葛藤
 
+- rid：92
 - 公開日：2026-05-03
 - 英語タイトル：When your PDA child wants to, but their nervous system won't let them
 - 状態：日本語概要あり（原文未照合）
@@ -118,6 +129,7 @@
 
 ## フラストレーション耐性とPDA：トランプ遊びから考える
 
+- rid：85
 - 公開日：2026-01-30
 - 英語タイトル：Frustration tolerance and PDA: what it actually looks like
 - 状態：日本語概要あり（原文未照合）
@@ -128,6 +140,7 @@
 
 ## PDAのアプローチに疑問を持ったとき、何が私を安心させたか
 
+- rid：73
 - 公開日：2025-09-12
 - 英語タイトル：What reassured me when I doubted my PDA approach
 - 状態：日本語概要あり（原文未照合）
@@ -138,6 +151,7 @@
 
 ## 一番小さくて、一番難しい変化：教えるのをやめて聞く
 
+- rid：71
 - 公開日：2025-07-18
 - 英語タイトル：Why teaching in the moment backfires with PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -148,6 +162,7 @@
 
 ## バーンアウトは罰なのか：意味を探す
 
+- rid：62
 - 公開日：2025-05-08
 - 英語タイトル：When PDA parenting feels like a cosmic punishment
 - 状態：日本語概要あり（原文未照合）
@@ -158,6 +173,7 @@
 
 ## PDA子育ての戦略：聖なる一時停止（Sacred Pause）の解説
 
+- rid：61
 - 公開日：2025-05-01
 - 英語タイトル：PDA parenting strategies: the Sacred Pause explained
 - 状態：日本語概要あり（原文未照合）
@@ -168,6 +184,7 @@
 
 ## バーンアウトせずにPDA児のために働きかける方法
 
+- rid：59
 - 公開日：2025-04-03
 - 英語タイトル：How to advocate for your PDA child without burning out
 - 状態：日本語概要あり（原文未照合）
@@ -178,6 +195,7 @@
 
 ## 6歳の息子をくるむ：PDAの家庭で見られる退行的な遊び
 
+- rid：58
 - 公開日：2025-03-27
 - 英語タイトル：PDA and regressive play: a pattern worth knowing about
 - 状態：日本語概要あり（原文未照合）
@@ -188,6 +206,7 @@
 
 ## きょうだいを再び分けるという難しい決断：PDA児ときょうだいの生活分離
 
+- rid：57
 - 公開日：2025-03-20
 - 英語タイトル：PDA siblings and the hard decision to separate the kids...again
 - 状態：日本語概要あり（原文未照合）
@@ -198,6 +217,7 @@
 
 ## 2025年に向けたAt Peace Parentsのビジョン
 
+- rid：50
 - 公開日：2024-12-12
 - 英語タイトル：Why PDA families deserve better than what the system offers
 - 状態：日本語概要あり（原文未照合）
@@ -208,6 +228,7 @@
 
 ## PDAの子どもとの年末年始のヒント
 
+- rid：49
 - 公開日：2024-12-05
 - 英語タイトル：PDA and the holidays: four tips that actually help
 - 状態：日本語概要あり（原文未照合）
@@ -218,6 +239,7 @@
 
 ## 夏は目が緑になる？ 訂正しない関わり方
 
+- rid：35
 - 公開日：2024-07-12
 - 英語タイトル：Why you don&#39;t have to correct your PDA child in the moment
 - 状態：日本語概要あり（原文未照合）
@@ -228,6 +250,7 @@
 
 ## ボードゲームで負けることには理由がある：治療的イコライズ
 
+- rid：30
 - 公開日：2024-05-24
 - 英語タイトル：Therapeutic equalizing: why I let my PDA son win every game
 - 状態：日本語概要あり（原文未照合）
@@ -238,6 +261,7 @@
 
 ## 感覚処理と作業療法：PDAの子どもに合う関わり方
 
+- rid：29
 - 公開日：2024-04-26
 - 英語タイトル：PDA and occupational therapy: five things that changed everything
 - 状態：日本語概要あり（原文未照合）
@@ -248,6 +272,7 @@
 
 ## 画面は良くも悪くもある：子どもをよく観察する
 
+- rid：20
 - 公開日：2024-01-19
 - 英語タイトル：PDA screen time: how to figure out what works for your child
 - 状態：日本語概要あり（原文未照合）
@@ -258,6 +283,7 @@
 
 ## 正される日々の中で：ディフュージョンという関わり方
 
+- rid：19
 - 公開日：2024-01-12
 - 英語タイトル：What to do when your PDA child constantly corrects you
 - 状態：日本語概要あり（原文未照合）
@@ -268,6 +294,7 @@
 
 ## なぜきょうだいの誕生日がPDA児にとって難しいのか
 
+- rid：17
 - 公開日：2023-11-17
 - 英語タイトル：Why sibling birthdays are so hard for PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -278,6 +305,7 @@
 
 ## 「どうすればいい？」への答え：自分の子どものデータで判断する
 
+- rid：15
 - 公開日：2023-11-03
 - 英語タイトル：PDA parenting: learning to trust your intuition
 - 状態：日本語概要あり（原文未照合）
@@ -288,6 +316,7 @@
 
 ## 環境調整か活性化か：PDA親が日々直面する選択
 
+- rid：12
 - 公開日：2023-09-22
 - 英語タイトル：Accommodate or activate: a choice PDA parents face daily
 - 状態：日本語概要あり（原文未照合）
@@ -298,6 +327,7 @@
 
 ## 安全を示すこと：わが子の食事を助けたもの
 
+- rid：11
 - 公開日：2023-09-08
 - 英語タイトル：Signaling safety: what helped my PDA child eat
 - 状態：日本語概要あり（原文未照合）
@@ -308,6 +338,7 @@
 
 ## 特別な興味が、子どもとつながる道になる
 
+- rid：9
 - 公開日：2023-08-11
 - 英語タイトル：What PDA special interests really teach our kids
 - 状態：日本語概要あり（原文未照合）
@@ -318,6 +349,7 @@
 
 ## ストリューイングとは：PDAの子どものための配慮
 
+- rid：7
 - 公開日：2023-07-21
 - 英語タイトル：What is strewing and why PDA parents need to know
 - 状態：日本語概要あり（原文未照合）
@@ -328,6 +360,7 @@
 
 ## ラディカル・アクセプタンス：ありのままを受け入れる
 
+- rid：6
 - 公開日：2023-06-30
 - 英語タイトル：What radical acceptance gave me as a PDA parent
 - 状態：日本語概要あり（原文未照合）
@@ -338,6 +371,7 @@
 
 ## 「〜していいよ」という言い方で、会話が変わった
 
+- rid：5
 - 公開日：2023-06-23
 - 英語タイトル：Two words that can change communication with your PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -348,6 +382,7 @@
 
 ## PDAの子どもに勝たせることの意味
 
+- rid：4
 - 公開日：2023-06-16
 - 英語タイトル：Why letting your PDA child win every game actually helps
 - 状態：日本語概要あり（原文未照合）
@@ -358,6 +393,7 @@
 
 ## 療法がうまくいかなくなるのはなぜか
 
+- rid：2
 - 公開日：2023-05-26
 - 英語タイトル：Why therapy works and then stops for PDA children
 - 状態：日本語概要あり（原文未照合）

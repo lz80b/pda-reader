@@ -259,12 +259,12 @@ def catalog_blocks(articles: list[dict], base: str) -> list:
         title = display_title(a)
         if a["title_en"] and a["title_en"] != title:
             title = f"{title}（{a['title_en']}）"
-        rows.append([a["published_at"], title, theme_names, status(a), L("原文", a["url"])])
+        rows.append([a["published_at"], title, str(a["rid"]), theme_names, status(a), L("原文", a["url"])])
     return [
         ("h1", "PDA日本語リーダー：全記事索引"),
         ("p", f"{len(articles)}件。概要は含みません。詳細はテーマ別索引を参照してください。"),
         ("p", "状態欄の「日本語概要あり（原文未照合）」は、索引用の要約があるが原文を確認していないことを示します。"),
-        ("table", ["公開日", "タイトル", "テーマ", "状態", "原文"], rows),
+        ("table", ["公開日", "タイトル", "rid", "テーマ", "状態", "原文"], rows),
         ("p", L("AIの入口（llms.txt）", base + "llms.txt")),
     ]
 
@@ -289,7 +289,7 @@ def topic_blocks(slug: str, title: str, desc: str, articles: list[dict], total: 
     ]
     for a in items:
         blocks.append(("h2", display_title(a)))
-        meta = [f"公開日：{a['published_at']}"]
+        meta = [f"rid：{a['rid']}", f"公開日：{a['published_at']}"]
         if a["title_en"] != display_title(a):
             meta.append(f"英語タイトル：{a['title_en']}")
         meta.append(f"状態：{status(a)}")
@@ -348,6 +348,9 @@ def init_prompt_text(base: str) -> str:
             .replace("{{THEME_COUNT}}", str(len(categories)))
             .replace("{{RECOMMENDED_INDEX_URL}}", f"{base}ai/topics/{recommended[0]}.md")
             .replace("{{BASE_URL}}", base))
+    # The read-state placeholder is filled in the browser at launch time.
+    if text.count("<<READ_STATE>>") != 1:
+        sys.exit("init prompt template must contain <<READ_STATE>> exactly once")
     leftover = [p for p in ("{{", "}}") if p in text]
     if leftover:
         sys.exit(f"init prompt template has unfilled placeholders: {leftover}")

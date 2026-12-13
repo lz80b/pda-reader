@@ -35,6 +35,9 @@
 .airow{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
 .airow button{font-size:12px;padding:7px 10px;flex:1 1 auto}
 .empty{text-align:center;color:var(--muted);padding:26px 0}
+.badge.read{background:var(--soft);color:var(--accent)}
+.status.warn{color:#8a4b12}
+@media(prefers-color-scheme:dark){.status.warn{color:#f0c08a}}
 
 /* Ask-AI widget fallbacks keep existing styles */
 details{margin-top:10px;border:1px solid var(--line);border-radius:12px}
@@ -59,11 +62,25 @@ details textarea{width:100%;margin:0;padding:12px;font-size:13px;line-height:1.5
   <a id="launch-claude" class="linkbutton" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new">ClaudeでPDA Readerを使う</a>
 </div>
 <div class="actions"><button id="launch-copy" type="button">初期化プロンプトをコピーする</button></div>
+<p class="small">ボタンで開けない場合は、このボタンで初期化プロンプトをコピーし、新しいチャットの入力欄に貼り付けて送信してください。既読情報も含まれています。</p>
 <p id="launch-status" class="status" role="status" aria-live="polite"></p>
 <details><summary>ほかのAIで使う・注意</summary>
 <p class="small">ChatGPTが開いたら、送信前に確認画面が出る場合があります。その場合は表示に従って送信してください。ボタンで開けないときは、「初期化プロンプトをコピーする」で得た文章を新しいチャットに貼り付けて送信してください。</p>
 <p class="small">ログイン状態や、AIがWebページを取得できるかは利用環境によって異なります。Geminiなどでは、コピーした文章を貼り付けて使ってください。</p>
 </details>
+</section>
+
+<!-- Reading state (v0.4): stored only in this browser -->
+<section id="reading-section">
+<h2>読書状態</h2>
+<p id="read-summary" class="status" role="status" aria-live="polite"></p>
+<p class="small">既読の記事番号（rid）は、このブラウザの保存領域にだけ保存されます。ChatGPTやClaudeを開くと、既読の記事番号が初期化プロンプトに入ります。本文や個人情報は含みません。このサイトから外部へ送信することはありません。</p>
+<div class="actions">
+  <a class="linkbutton" href="reading-state.html">既読情報の保存・取り込み</a>
+  <button id="copy-save-request" type="button">既読情報を保存する依頼文をコピー</button>
+</div>
+<p class="small">別の端末で使っているChatGPTのチャットに、コピーした依頼文を貼り付けて送信すると、AIが保存用のリンクを作ります。そのリンクをこのブラウザで開くと、保存できます。</p>
+<p id="reading-status" class="status" role="status" aria-live="polite"></p>
 </section>
 
 <!-- Article index -->
@@ -73,15 +90,21 @@ details textarea{width:100%;margin:0;padding:12px;font-size:13px;line-height:1.5
 
 <div class="toolbar">
   <input id="search" type="search" placeholder="キーワードで検索（日本語・英語・タグ）" inputmode="search" autocapitalize="none">
-  <select id="sort">
+  <select id="sort" aria-label="並び順">
     <option value="desc">公開日：新しい順</option>
     <option value="asc">公開日：古い順</option>
+  </select>
+  <select id="read-filter" aria-label="既読の絞り込み">
+    <option value="all">すべて</option>
+    <option value="unread">未読のみ</option>
+    <option value="read">既読のみ</option>
   </select>
 </div>
 <div class="kicker" style="margin:4px 0 6px;font-weight:700">テーマ</div>
 <div class="chips" id="theme-list"></div>
 <div class="kicker" style="margin:4px 0 6px;font-weight:700">タグ</div>
 <div class="chips" id="chip-list"></div>
+<p id="read-count" class="count"></p>
 <p id="result-count" class="count"></p>
 
 <div id="featured-label" class="kicker" style="margin:18px 0 8px;font-weight:700">おすすめ記事</div>
@@ -117,4 +140,4 @@ details textarea{width:100%;margin:0;padding:12px;font-size:13px;line-height:1.5
 </section>
 
 <footer>At Peace Parentsの公式日本語版ではありません。記事本文の転載は行いません。入力URL・プロンプトは選択したAIサービスに渡されます。このサイト自体には入力内容を保存する仕組みはありません。</footer>
-</main><script src="app.js" defer></script><script src="https://cdn.jsdelivr.net/npm/ask-ai-widget@0.1.0/dist/ask-ai.min.js" defer></script></body></html>
+</main><script src="readstate.js" defer></script><script src="app.js" defer></script><script src="https://cdn.jsdelivr.net/npm/ask-ai-widget@0.1.0/dist/ask-ai.min.js" defer></script></body></html>

@@ -8,6 +8,7 @@
 
 ## 学校が見逃すPDAのマスキングとメルトダウン
 
+- rid：108
 - 公開日：2026-11-06
 - 英語タイトル：What school doesn't see: PDA masking and meltdowns
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## PDAバーンアウトからの回復：二歩進み一歩下がる
 
+- rid：100
 - 公開日：2026-07-17
 - 英語タイトル：PDA burnout recovery: two steps forward, one back
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## 家では一番大変になるのは、家族を一番信頼しているから
 
+- rid：26
 - 公開日：2024-03-22
 - 英語タイトル：PDA parent blame: why you see the hardest behavior
 - 状態：日本語概要あり（原文未照合）

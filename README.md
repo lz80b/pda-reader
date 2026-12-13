@@ -28,6 +28,10 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 | `ai/init-prompt-claude.txt` | Claudeに渡す初期化プロンプト（末尾に送信ボタンの案内）（生成物。手で直さない） |
 | `templates/chatgpt-init.template.md` | 初期化プロンプトのテンプレート。テーマ名・URLは `build-ai.py` が `THEMES` とBASE_URLから埋める |
 | `data/themes.json` | テーマ定義（`THEMES` から生成）。人間向けUIのテーマ絞り込みに使う |
+| `data/rids.json` | 記事の既読番号（rid）の台帳（記事ID → rid）。一度割り当てた番号は変更・再利用しない。`merge-articles.py` が更新する |
+| `readstate.js` | 既読管理（v0.4）。localStorageの既読集合、ORマージ、ABSA'nリンクの解析（ブラウザとテストで共用） |
+| `reading-state.html` / `reading-state.js` | 既読情報の保存・取り込みページ（ABSA'nリンクの受け取り、保存済み状態の表示、既存チャットへの取り込み文） |
+| `test/readstate.test.js` | 既読管理の自動テスト。`node --test test/readstate.test.js` で実行 |
 
 ## 記事データについて
 

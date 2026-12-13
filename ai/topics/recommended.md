@@ -10,6 +10,7 @@
 
 ## PDAという理解の枠組みが子どもの見え方をどう変えるか
 
+- rid：94
 - 公開日：2026-05-15
 - 英語タイトル：How the PDA lens can change the way you see your child
 - 状態：日本語概要あり（原文未照合）
@@ -20,6 +21,7 @@
 
 ## やりたいのに神経系が許さない：PDA児の葛藤
 
+- rid：92
 - 公開日：2026-05-03
 - 英語タイトル：When your PDA child wants to, but their nervous system won't let them
 - 状態：日本語概要あり（原文未照合）
@@ -30,6 +32,7 @@
 
 ## なぜ「考える脳」を使った戦略がPDA児に失敗するのか
 
+- rid：99
 - 公開日：2026-07-03
 - 英語タイトル：Why thinking-brain strategies fail PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -40,6 +43,7 @@
 
 ## かんしゃくは敵ではない：神経系からの信号として見る
 
+- rid：83
 - 公開日：2026-01-16
 - 英語タイトル：PDA meltdowns don&#39;t mean you&#39;re doing it wrong
 - 状態：日本語概要あり（原文未照合）
@@ -50,6 +54,7 @@
 
 ## 活性化させるか、配慮するか：朝の選択
 
+- rid：97
 - 公開日：2026-06-12
 - 英語タイトル：The choice point at the heart of PDA parenting
 - 状態：日本語概要あり（原文未照合）
@@ -60,6 +65,7 @@
 
 ## PDA児を支援する12の環境調整
 
+- rid：36
 - 公開日：2024-07-19
 - 英語タイトル：How to support a PDA child: 12 accommodations explained
 - 状態：日本語概要あり（原文未照合）
@@ -70,6 +76,7 @@
 
 ## PDA児に境界線を設定してよい
 
+- rid：90
 - 公開日：2026-04-17
 - 英語タイトル：You are allowed to set boundaries with your PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -80,6 +87,7 @@
 
 ## PDAときょうだい児のメンタルヘルス：短いガイド
 
+- rid：39
 - 公開日：2024-08-02
 - 英語タイトル：PDA, siblings and mental health: a short guide
 - 状態：日本語概要あり（原文未照合）
@@ -90,6 +98,7 @@
 
 ## PDA子育て：トレードオフを嘆いてもよい
 
+- rid：98
 - 公開日：2026-06-19
 - 英語タイトル：PDA parenting: it's okay to grieve the tradeoffs
 - 状態：日本語概要あり（原文未照合）
@@ -100,6 +109,7 @@
 
 ## PDAと最も改善しにくい基本的欲求：6年間で学んだこと
 
+- rid：40
 - 公開日：2024-08-16
 - 英語タイトル：PDA and the &quot;Stickiest Basic Need&quot;: what six years taught me
 - 状態：日本語概要あり（原文未照合）

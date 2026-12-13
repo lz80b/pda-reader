@@ -8,6 +8,7 @@
 
 ## PDA児が再び学校に通い始めるとき：役立つ聖なる一時停止
 
+- rid：101
 - 公開日：2026-09-18
 - 英語タイトル：When your PDA child starts school again: the Sacred Pause that helps
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## PDA子育て：トレードオフを嘆いてもよい
 
+- rid：98
 - 公開日：2026-06-19
 - 英語タイトル：PDA parenting: it's okay to grieve the tradeoffs
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## PDAバーンアウト回復を教える私も、まだ落ち込むことがある
 
+- rid：95
 - 公開日：2026-05-22
 - 英語タイトル：I teach PDA burnout recovery. I still spiral sometimes.
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@
 
 ## 昨日の失敗と修復：神経系に配慮する子育て
 
+- rid：93
 - 公開日：2026-05-08
 - 英語タイトル：I lost my patience with my PDA sons. Here&#39;s what I did next.
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@
 
 ## PDAのバーンアウトからの回復：感謝と安心
 
+- rid：91
 - 公開日：2026-04-24
 - 英語タイトル：What coming out of PDA burnout actually looks like
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@
 
 ## PDAバーンアウトの兆候：わが子の場合
 
+- rid：89
 - 公開日：2026-03-27
 - 英語タイトル：PDA burnout signs: what they looked like for my son
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@
 
 ## 自分を責めてしまう日に
 
+- rid：88
 - 公開日：2026-03-06
 - 英語タイトル：Crying in the parking lot: a PDA parenting moment
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@
 
 ## 根本的受容をPDA子育ての戦略とする
 
+- rid：87
 - 公開日：2026-02-20
 - 英語タイトル：Radical acceptance as a PDA parenting strategy
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@
 
 ## PDAバーンアウト回復と、重要な小さな瞬間
 
+- rid：84
 - 公開日：2026-01-23
 - 英語タイトル：PDA burnout recovery and the small moments that matter
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@
 
 ## かんしゃくは敵ではない：神経系からの信号として見る
 
+- rid：83
 - 公開日：2026-01-16
 - 英語タイトル：PDA meltdowns don&#39;t mean you&#39;re doing it wrong
 - 状態：日本語概要あり（原文未照合）
@@ -108,6 +118,7 @@
 
 ## 11歳の誕生日と、PDAの親としての変化
 
+- rid：82
 - 公開日：2026-01-09
 - 英語タイトル：PDA parenting and the unexpected gifts of losing control
 - 状態：日本語概要あり（原文未照合）
@@ -118,6 +129,7 @@
 
 ## PDAの子どもが外に出たがらない時
 
+- rid：81
 - 公開日：2026-01-02
 - 英語タイトル：Why your PDA child won&#39;t go outside, and what to do
 - 状態：日本語概要あり（原文未照合）
@@ -128,6 +140,7 @@
 
 ## PDA子育てと恐怖：愛から決断を下す方法
 
+- rid：75
 - 公開日：2025-10-10
 - 英語タイトル：PDA parenting and fear: how to make decisions from love
 - 状態：日本語概要あり（原文未照合）
@@ -138,6 +151,7 @@
 
 ## 体が外出を許さない時
 
+- rid：70
 - 公開日：2025-07-11
 - 英語タイトル：What to do when your PDA child won&#39;t leave the house
 - 状態：日本語概要あり（原文未照合）
@@ -148,6 +162,7 @@
 
 ## 親が向き合う恐れ：受容がもたらしたもの
 
+- rid：63
 - 公開日：2025-05-16
 - 英語タイトル：What PDA parents are most afraid of and what actually happens
 - 状態：日本語概要あり（原文未照合）
@@ -158,6 +173,7 @@
 
 ## バーンアウトは罰なのか：意味を探す
 
+- rid：62
 - 公開日：2025-05-08
 - 英語タイトル：When PDA parenting feels like a cosmic punishment
 - 状態：日本語概要あり（原文未照合）
@@ -168,6 +184,7 @@
 
 ## PDA子育ての戦略：聖なる一時停止（Sacred Pause）の解説
 
+- rid：61
 - 公開日：2025-05-01
 - 英語タイトル：PDA parenting strategies: the Sacred Pause explained
 - 状態：日本語概要あり（原文未照合）
@@ -178,6 +195,7 @@
 
 ## この半年間：PDAの子育てと自分の生活
 
+- rid：60
 - 公開日：2025-04-25
 - 英語タイトル：PDA parenting: showing up when everything feels hard
 - 状態：日本語概要あり（原文未照合）
@@ -188,6 +206,7 @@
 
 ## 子育て本を投げたくなったら：PDAの子育ての10の例
 
+- rid：55
 - 公開日：2025-02-27
 - 英語タイトル：PDA parenting: 10 creative solutions from real families
 - 状態：日本語概要あり（原文未照合）
@@ -198,6 +217,7 @@
 
 ## 5年前の自分に宛てた手紙
 
+- rid：54
 - 公開日：2025-02-06
 - 英語タイトル：PDA parenting: what I would say to my past self
 - 状態：日本語概要あり（原文未照合）
@@ -208,6 +228,7 @@
 
 ## PDA子育てと、想定していた家族生活を手放すこと
 
+- rid：44
 - 公開日：2024-09-05
 - 英語タイトル：PDA parenting and letting go of the family life you imagined
 - 状態：日本語概要あり（原文未照合）
@@ -218,6 +239,7 @@
 
 ## 自分の直感を信じ直す：PDAの親へ
 
+- rid：43
 - 公開日：2024-08-29
 - 英語タイトル：Trusting your instincts as a PDA parent
 - 状態：日本語概要あり（原文未照合）
@@ -228,6 +250,7 @@
 
 ## PDAと食事：四年間の手放すことの学び
 
+- rid：24
 - 公開日：2024-03-01
 - 英語タイトル：PDA eating: four years of learning to let go
 - 状態：日本語概要あり（原文未照合）
@@ -238,6 +261,7 @@
 
 ## 「将来への不安」が子育てを動かしていないか
 
+- rid：22
 - 公開日：2024-02-09
 - 英語タイトル：Is fear of the future driving your PDA parenting decisions
 - 状態：日本語概要あり（原文未照合）
@@ -248,6 +272,7 @@
 
 ## PDAを知る前に子育てした自分を許すこと
 
+- rid：21
 - 公開日：2024-02-02
 - 英語タイトル：Forgiving yourself for parenting before you knew about PDA
 - 状態：日本語概要あり（原文未照合）
@@ -258,6 +283,7 @@
 
 ## PDAの子育てで感じる孤独と、打ち明けること
 
+- rid：18
 - 公開日：2023-12-08
 - 英語タイトル：PDA parent isolation: a confession about wanting company
 - 状態：日本語概要あり（原文未照合）
@@ -268,6 +294,7 @@
 
 ## 神経科学だけではない、親を支えるもの
 
+- rid：8
 - 公開日：2023-08-04
 - 英語タイトル：Trusting your gut as a PDA parent
 - 状態：日本語概要あり（原文未照合）

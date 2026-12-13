@@ -19,7 +19,8 @@
       "学校"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 1
   },
   {
     "id": "To-Therapy-or-Not-to-Therapy%3F",
@@ -43,7 +44,8 @@
       "PDAの理解"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 2
   },
   {
     "id": "Are-all-PDA-Children-also-Autistic%3F",
@@ -67,7 +69,8 @@
       "PDAの理解"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 3
   },
   {
     "id": "The-logic-of-letting-your-child-win",
@@ -90,7 +93,8 @@
       "実話"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 4
   },
   {
     "id": "Two-simple-words",
@@ -114,7 +118,8 @@
       "実話"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 5
   },
   {
     "id": "Peeling-Bananas-and-Radical-Acceptance",
@@ -138,7 +143,8 @@
       "休暇"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 6
   },
   {
     "id": "What-is-Strewing-%3F",
@@ -162,7 +168,8 @@
       "実践としてのストリューイング"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 7
   },
   {
     "id": "A-Woo-Woo-Kind-of-Week",
@@ -185,7 +192,8 @@
       "直感を信じる"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 8
   },
   {
     "id": "Special-Interests-as-a-conduit",
@@ -209,7 +217,8 @@
       "PDAの理解"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 9
   },
   {
     "id": "sensory-evaluations-through-a-pda-lens",
@@ -232,7 +241,8 @@
       "PDAの理解"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 10
   },
   {
     "id": "signaling-safety-eating",
@@ -254,7 +264,8 @@
       "実話"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 11
   },
   {
     "id": "accommodate-or-activate",
@@ -275,7 +286,8 @@
       "実話"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 12
   },
   {
     "id": "sports-threat-response",
@@ -296,7 +308,8 @@
       "実話"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 13
   },
   {
     "id": "parent-burnout-gift",
@@ -316,7 +329,8 @@
       "根本的受容"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 14
   },
   {
     "id": "But-what-should-I-do-%3F",
@@ -336,7 +350,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 15
   },
   {
     "id": "holiday-gauntlet",
@@ -358,7 +373,8 @@
       "PDA子育ての歩み"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 16
   },
   {
     "id": "sibling-birthdays",
@@ -380,7 +396,8 @@
       "きょうだい"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 17
   },
   {
     "id": "Secret-confessions",
@@ -400,7 +417,8 @@
       "直感を信じる"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 18
   },
   {
     "id": "Skiing-and-Equalizing",
@@ -423,7 +441,8 @@
       "聖なる一時停止"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 19
   },
   {
     "id": "Glorious-and-terrible-screens-!",
@@ -444,7 +463,8 @@
       "画面時間"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 20
   },
   {
     "id": "self-forgiveness",
@@ -462,7 +482,8 @@
       "直感を信じる"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 21
   },
   {
     "id": "Where-is-a-%22-future-fear-%22-driving-your-parenting-%3F",
@@ -481,7 +502,8 @@
       "直感を信じる"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 22
   },
   {
     "id": "signal-safety-seven-ways",
@@ -500,7 +522,8 @@
       "耐性の窓"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 23
   },
   {
     "id": "letting-go-and-eating",
@@ -521,7 +544,8 @@
       "パラダイムシフト"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 24
   },
   {
     "id": "why-still-use-term-pda",
@@ -542,7 +566,8 @@
       "パラダイムシフト"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 25
   },
   {
     "id": "Safest-of-the-Safe",
@@ -561,7 +586,8 @@
       "神経系の安全"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 26
   },
   {
     "id": "pda-autonomy-and-food",
@@ -582,7 +608,8 @@
       "実践としてのストリューイング"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 27
   },
   {
     "id": "You-are-the-expert",
@@ -603,7 +630,8 @@
       "PDA子育ての歩み"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 28
   },
   {
     "id": "Sensory-Processing,-Occupational-Therapy,-and-PDA",
@@ -623,7 +651,8 @@
       "治療的な遊び"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 29
   },
   {
     "id": "why-i-lose-every-boardgame",
@@ -642,7 +671,8 @@
       "負けること"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 30
   },
   {
     "id": "Does-my-child-have-no-empathy%3F",
@@ -659,7 +689,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 31
   },
   {
     "id": "is-your-anxiety-causing-your-child-s-anxiety-hint-no",
@@ -676,7 +707,8 @@
       "不安"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 32
   },
   {
     "id": "meltdowns-out-of-nowhere",
@@ -695,7 +727,8 @@
       "耐性の窓"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 33
   },
   {
     "id": "A-tough-week-that-I-wouldn't-do-differently",
@@ -716,7 +749,8 @@
       "耐性の窓"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 34
   },
   {
     "id": "Green-eyes-in-the-summer-",
@@ -734,7 +768,8 @@
       "聖なる一時停止"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 35
   },
   {
     "id": "12-accommodations",
@@ -752,7 +787,8 @@
     ],
     "content_type": "practical",
     "featured": true,
-    "featured_order": 6
+    "featured_order": 6,
+    "rid": 36
   },
   {
     "id": "Is-fear-of-the-future-getting-you-stuck%3F",
@@ -769,7 +805,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 37
   },
   {
     "id": "Anyone-need-a-pep-talk%3F",
@@ -787,7 +824,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 38
   },
   {
     "id": "pda-siblings-and-mental-health",
@@ -805,7 +843,8 @@
     ],
     "content_type": "practical",
     "featured": true,
-    "featured_order": 8
+    "featured_order": 8,
+    "rid": 39
   },
   {
     "id": "Six-years-ago",
@@ -827,7 +866,8 @@
     ],
     "content_type": "mixed",
     "featured": true,
-    "featured_order": 10
+    "featured_order": 10,
+    "rid": 40
   },
   {
     "id": "worse-before-better",
@@ -852,7 +892,8 @@
       "PDAの理解"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 41
   },
   {
     "id": "back-to-school-dread",
@@ -871,7 +912,8 @@
       "学校"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 42
   },
   {
     "id": "trusting-yourself-again",
@@ -891,7 +933,8 @@
       "直感を信じる"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 43
   },
   {
     "id": "letting-go-family-life-imagined",
@@ -911,7 +954,8 @@
       "根本的受容"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 44
   },
   {
     "id": "accommodations-real-life",
@@ -931,7 +975,8 @@
       "学校"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 45
   },
   {
     "id": "eating-frozen-meals-in-my-kitchen",
@@ -949,7 +994,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 46
   },
   {
     "id": "co-regulation",
@@ -967,7 +1013,8 @@
       "神経系の安全"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 47
   },
   {
     "id": "sleep-and-pda",
@@ -987,7 +1034,8 @@
       "睡眠"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 48
   },
   {
     "id": "holiday-tips-for-parenting-a-pdaer",
@@ -1007,7 +1055,8 @@
       "祝日"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 49
   },
   {
     "id": "moving-into-2025-with-a-clear-vision",
@@ -1026,7 +1075,8 @@
       "研究"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 50
   },
   {
     "id": "raising-a-pdaer-the-sun-and-the-soil",
@@ -1046,7 +1096,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 51
   },
   {
     "id": "is-my-child-really-pda",
@@ -1064,7 +1115,8 @@
       "耐性の窓"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 52
   },
   {
     "id": "pda-lens-without-diagnosis",
@@ -1084,7 +1136,8 @@
       "根本的受容"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 53
   },
   {
     "id": "a-letter-from-your-future-self",
@@ -1104,7 +1157,8 @@
       "マインドフルネス"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 54
   },
   {
     "id": "have-you-thrown-a-parenting-book-across-the-room",
@@ -1122,7 +1176,8 @@
       "スピリチュアル"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 55
   },
   {
     "id": "full-circle-moments",
@@ -1140,7 +1195,8 @@
       "画面時間"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 56
   },
   {
     "id": "splitting-the-kids-again",
@@ -1160,7 +1216,8 @@
       "休暇"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 57
   },
   {
     "id": "swaddling-my-six-year-old",
@@ -1179,7 +1236,8 @@
       "治療的な遊び"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 58
   },
   {
     "id": "advocate-without-burning-out",
@@ -1198,7 +1256,8 @@
       "根本的受容"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 59
   },
   {
     "id": "the-last-six-months",
@@ -1216,7 +1275,8 @@
       "意味を見つける"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 60
   },
   {
     "id": "sacred-pause-may",
@@ -1236,7 +1296,8 @@
       "聖なる一時停止"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 61
   },
   {
     "id": "does-burnout-feel-like-a-cosmic-punishment",
@@ -1256,7 +1317,8 @@
       "スピリチュアル"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 62
   },
   {
     "id": "the-fear-we-face-as-parents",
@@ -1275,7 +1337,8 @@
       "直感を信じる"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 63
   },
   {
     "id": "why-acceptance-hurdle",
@@ -1295,7 +1358,8 @@
       "学校"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 64
   },
   {
     "id": "a-space-for-us",
@@ -1314,7 +1378,8 @@
       "診断"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 65
   },
   {
     "id": "frustration-tolerance-backfires",
@@ -1333,7 +1398,8 @@
       "耐性の窓"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 66
   },
   {
     "id": "the-things-we-do-as-parents-of-pda-children-and-teens",
@@ -1352,7 +1418,8 @@
       "根本的受容"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 67
   },
   {
     "id": "When-Presence-Is-All-We-Have",
@@ -1369,7 +1436,8 @@
       "神経系の反応"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 68
   },
   {
     "id": "it-s-been-a-big-week-around-here",
@@ -1389,7 +1457,8 @@
       "休暇"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 69
   },
   {
     "id": "My-body-won't-let-me",
@@ -1409,7 +1478,8 @@
       "神経系とPDA"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 70
   },
   {
     "id": "The-smallest-hardest-shift",
@@ -1430,7 +1500,8 @@
       "PDAの理解"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 71
   },
   {
     "id": "burnout-before-again",
@@ -1450,7 +1521,8 @@
       "根本的受容"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 72
   },
   {
     "id": "internalized-pda-calling-people-names",
@@ -1472,7 +1544,8 @@
       "PDAの理解"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 73
   },
   {
     "id": "four-year-anniversary",
@@ -1489,7 +1562,8 @@
       "アドボカシーと制度の変革"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 74
   },
   {
     "id": "fear-of-the-future",
@@ -1511,7 +1585,8 @@
       "直感を信じる"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 75
   },
   {
     "id": "retiring-our-service-dog",
@@ -1532,7 +1607,8 @@
       "学校"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 76
   },
   {
     "id": "panic-and-podcasts",
@@ -1553,7 +1629,8 @@
       "耐性の窓"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 77
   },
   {
     "id": "success-stories",
@@ -1571,7 +1648,8 @@
       "実話"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 78
   },
   {
     "id": "research-university-michigan",
@@ -1591,7 +1669,8 @@
       "研究"
     ],
     "content_type": "research",
-    "featured": false
+    "featured": false,
+    "rid": 79
   },
   {
     "id": "managing-holidays-with-pda-teen",
@@ -1613,7 +1692,8 @@
       "実話"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 80
   },
   {
     "id": "when-your-pda-child-wont-get-out-in-nature",
@@ -1633,7 +1713,8 @@
       "耐性の窓"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 81
   },
   {
     "id": "pda-birthdays-and-owls",
@@ -1652,7 +1733,8 @@
       "PDA子育ての歩み"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 82
   },
   {
     "id": "pda-meltdowns-are-not-the-enemy",
@@ -1673,7 +1755,8 @@
     ],
     "content_type": "mixed",
     "featured": true,
-    "featured_order": 4
+    "featured_order": 4,
+    "rid": 83
   },
   {
     "id": "burnout-recovery-small-moments",
@@ -1694,7 +1777,8 @@
       "根本的受容"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 84
   },
   {
     "id": "understanding_frustration_tolerance_and_PDA",
@@ -1716,7 +1800,8 @@
       "耐性の窓"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 85
   },
   {
     "id": "self-determination-indeed",
@@ -1735,7 +1820,8 @@
       "専門家に理解されにくい"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 86
   },
   {
     "id": "radical-acceptance-strategy",
@@ -1756,7 +1842,8 @@
       "根本的受容"
     ],
     "content_type": "conceptual",
-    "featured": false
+    "featured": false,
+    "rid": 87
   },
   {
     "id": "ive-been-beating-myself-up-lately",
@@ -1775,7 +1862,8 @@
       "PDA子育ての歩み"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 88
   },
   {
     "id": "burnout-signs-son",
@@ -1796,7 +1884,8 @@
       "耐性の窓"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 89
   },
   {
     "id": "set-boundaries",
@@ -1816,7 +1905,8 @@
     ],
     "content_type": "practical",
     "featured": true,
-    "featured_order": 7
+    "featured_order": 7,
+    "rid": 90
   },
   {
     "id": "pda-parenting-gratitude-lowered-threat-response",
@@ -1836,7 +1926,8 @@
       "神経系の安全"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 91
   },
   {
     "id": "wants-to-but-nervous-system-wont",
@@ -1859,7 +1950,8 @@
     ],
     "content_type": "conceptual",
     "featured": true,
-    "featured_order": 2
+    "featured_order": 2,
+    "rid": 92
   },
   {
     "id": "i-got-it-wrong-yesterday-pda-parenting-nervous-system",
@@ -1881,7 +1973,8 @@
       "耐性の窓"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 93
   },
   {
     "id": "what-is-the-pda-lens",
@@ -1901,7 +1994,8 @@
     ],
     "content_type": "conceptual",
     "featured": true,
-    "featured_order": 1
+    "featured_order": 1,
+    "rid": 94
   },
   {
     "id": "burnout-recovery-not-linear",
@@ -1923,7 +2017,8 @@
       "耐性の窓"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 95
   },
   {
     "id": "pda-burnout-recovery-minecraft",
@@ -1947,7 +2042,8 @@
       "治療的な遊び"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 96
   },
   {
     "id": "activate-or-accommodate-pda-parenting",
@@ -1970,7 +2066,8 @@
     ],
     "content_type": "mixed",
     "featured": true,
-    "featured_order": 5
+    "featured_order": 5,
+    "rid": 97
   },
   {
     "id": "grieving-the-tradeoffs",
@@ -1991,7 +2088,8 @@
     ],
     "content_type": "experience",
     "featured": true,
-    "featured_order": 9
+    "featured_order": 9,
+    "rid": 98
   },
   {
     "id": "thinking-brain-strategies-fail",
@@ -2015,7 +2113,8 @@
     ],
     "content_type": "conceptual",
     "featured": true,
-    "featured_order": 3
+    "featured_order": 3,
+    "rid": 99
   },
   {
     "id": "burnout-recovery-two-steps",
@@ -2037,7 +2136,8 @@
       "耐性の窓"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 100
   },
   {
     "id": "school-refusal-sacred-pause",
@@ -2059,7 +2159,8 @@
       "学校"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 101
   },
   {
     "id": "why-small-things-tip-your-pda-child-over-the-edge",
@@ -2078,7 +2179,8 @@
       "耐性の窓"
     ],
     "content_type": "mixed",
-    "featured": false
+    "featured": false,
+    "rid": 102
   },
   {
     "id": "constant-rejection",
@@ -2099,7 +2201,8 @@
       "PDAの理解"
     ],
     "content_type": "experience",
-    "featured": false
+    "featured": false,
+    "rid": 103
   },
   {
     "id": "finding-autonomy-small-stuff",
@@ -2119,7 +2222,8 @@
       "子育ての考え方"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 104
   },
   {
     "id": "why-halloween",
@@ -2138,7 +2242,8 @@
       "PDA子育ての歩み"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 105
   },
   {
     "id": "untrue-things",
@@ -2158,7 +2263,8 @@
       "実践ツール"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 106
   },
   {
     "id": "reduce-power-struggles",
@@ -2178,7 +2284,8 @@
       "子育ての考え方"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 107
   },
   {
     "id": "school-masking-meltdowns",
@@ -2197,7 +2304,8 @@
       "学校"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 108
   },
   {
     "id": "daaq-screening-tool",
@@ -2217,7 +2325,8 @@
       "研究"
     ],
     "content_type": "research",
-    "featured": false
+    "featured": false,
+    "rid": 109
   },
   {
     "id": "ask-for-help",
@@ -2237,6 +2346,7 @@
       "実践ツール"
     ],
     "content_type": "practical",
-    "featured": false
+    "featured": false,
+    "rid": 110
   }
 ]

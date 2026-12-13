@@ -8,6 +8,7 @@
 
 ## PDA児が事実と異なることを言ったときの対応
 
+- rid：106
 - 公開日：2026-10-23
 - 英語タイトル：What to do when your PDA child says something untrue
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## PDA児の子育てが絶え間ない拒絶のように感じるとき
 
+- rid：103
 - 公開日：2026-10-02
 - 英語タイトル：When parenting a PDA child feels like constant rejection
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## 小さなきっかけが子どもを崩す理由：ドングリより大切なこと
 
+- rid：102
 - 公開日：2026-09-25
 - 英語タイトル：Why small things tip your PDA child over the edge
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@
 
 ## PDAバーンアウトからの回復：二歩進み一歩下がる
 
+- rid：100
 - 公開日：2026-07-17
 - 英語タイトル：PDA burnout recovery: two steps forward, one back
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@
 
 ## なぜ「考える脳」を使った戦略がPDA児に失敗するのか
 
+- rid：99
 - 公開日：2026-07-03
 - 英語タイトル：Why thinking-brain strategies fail PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@
 
 ## 活性化させるか、配慮するか：朝の選択
 
+- rid：97
 - 公開日：2026-06-12
 - 英語タイトル：The choice point at the heart of PDA parenting
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@
 
 ## マインクラフトでバーンアウトを乗り越えた：父親の仮説
 
+- rid：96
 - 公開日：2026-05-29
 - 英語タイトル：What my son&#39;s Minecraft world revealed about PDA burnout
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@
 
 ## PDAバーンアウト回復を教える私も、まだ落ち込むことがある
 
+- rid：95
 - 公開日：2026-05-22
 - 英語タイトル：I teach PDA burnout recovery. I still spiral sometimes.
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@
 
 ## 昨日の失敗と修復：神経系に配慮する子育て
 
+- rid：93
 - 公開日：2026-05-08
 - 英語タイトル：I lost my patience with my PDA sons. Here&#39;s what I did next.
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@
 
 ## やりたいのに神経系が許さない：PDA児の葛藤
 
+- rid：92
 - 公開日：2026-05-03
 - 英語タイトル：When your PDA child wants to, but their nervous system won't let them
 - 状態：日本語概要あり（原文未照合）
@@ -108,6 +118,7 @@
 
 ## PDAのバーンアウトからの回復：感謝と安心
 
+- rid：91
 - 公開日：2026-04-24
 - 英語タイトル：What coming out of PDA burnout actually looks like
 - 状態：日本語概要あり（原文未照合）
@@ -118,6 +129,7 @@
 
 ## PDAバーンアウトの兆候：わが子の場合
 
+- rid：89
 - 公開日：2026-03-27
 - 英語タイトル：PDA burnout signs: what they looked like for my son
 - 状態：日本語概要あり（原文未照合）
@@ -128,6 +140,7 @@
 
 ## フラストレーション耐性とPDA：トランプ遊びから考える
 
+- rid：85
 - 公開日：2026-01-30
 - 英語タイトル：Frustration tolerance and PDA: what it actually looks like
 - 状態：日本語概要あり（原文未照合）
@@ -138,6 +151,7 @@
 
 ## PDAの子どもが外に出たがらない時
 
+- rid：81
 - 公開日：2026-01-02
 - 英語タイトル：Why your PDA child won&#39;t go outside, and what to do
 - 状態：日本語概要あり（原文未照合）
@@ -148,6 +162,7 @@
 
 ## PDAの進展が実際にどう見えるか：実話
 
+- rid：78
 - 公開日：2025-11-07
 - 英語タイトル：What PDA progress actually looks like: real stories
 - 状態：日本語概要あり（原文未照合）
@@ -158,6 +173,7 @@
 
 ## 私のパニック発作がPDA児について教えてくれたこと
 
+- rid：77
 - 公開日：2025-10-31
 - 英語タイトル：What my panic attack taught me about my PDA kids
 - 状態：日本語概要あり（原文未照合）
@@ -168,6 +184,7 @@
 
 ## 補助犬の引退：4年間の学校生活を振り返る
 
+- rid：76
 - 公開日：2025-10-24
 - 英語タイトル：My PDA son just retired his service dog
 - 状態：日本語概要あり（原文未照合）
@@ -178,6 +195,7 @@
 
 ## PDAのアプローチに疑問を持ったとき、何が私を安心させたか
 
+- rid：73
 - 公開日：2025-09-12
 - 英語タイトル：What reassured me when I doubted my PDA approach
 - 状態：日本語概要あり（原文未照合）
@@ -188,6 +206,7 @@
 
 ## PDAバーンアウトを経験済みの場合、何が変わるか
 
+- rid：72
 - 公開日：2025-07-25
 - 英語タイトル：What changes when you have been through PDA burnout before
 - 状態：日本語概要あり（原文未照合）
@@ -198,6 +217,7 @@
 
 ## 体が外出を許さない時
 
+- rid：70
 - 公開日：2025-07-11
 - 英語タイトル：What to do when your PDA child won&#39;t leave the house
 - 状態：日本語概要あり（原文未照合）
@@ -208,6 +228,7 @@
 
 ## PDAの家庭の一週間：自立と疲れが同時にある日々
 
+- rid：69
 - 公開日：2025-06-27
 - 英語タイトル：PDA parenting: autonomy, self-compassion, and real life
 - 状態：日本語概要あり（原文未照合）
@@ -218,6 +239,7 @@
 
 ## 何もできない時、そばにいること
 
+- rid：68
 - 公開日：2025-06-20
 - 英語タイトル：PDA parenting: when presence is the only thing left
 - 状態：日本語概要あり（原文未照合）
@@ -228,6 +250,7 @@
 
 ## PDAの子どもを育てる親の工夫：実例集
 
+- rid：67
 - 公開日：2025-06-12
 - 英語タイトル：The things PDA parents do that other parents can&#39;t imagine
 - 状態：日本語概要あり（原文未照合）
@@ -238,6 +261,7 @@
 
 ## なぜ不満耐性の養成がPDA児に逆効果になるのか
 
+- rid：66
 - 公開日：2025-06-05
 - 英語タイトル：Why building frustration tolerance backfires with PDA kids
 - 状態：日本語概要あり（原文未照合）
@@ -248,6 +272,7 @@
 
 ## なぜ受容がPDA子育ての最大のハードルなのか
 
+- rid：64
 - 公開日：2025-05-22
 - 英語タイトル：Why acceptance is the biggest hurdle in PDA parenting
 - 状態：日本語概要あり（原文未照合）
@@ -258,6 +283,7 @@
 
 ## PDA子育ての戦略：聖なる一時停止（Sacred Pause）の解説
 
+- rid：61
 - 公開日：2025-05-01
 - 英語タイトル：PDA parenting strategies: the Sacred Pause explained
 - 状態：日本語概要あり（原文未照合）
@@ -268,6 +294,7 @@
 
 ## うちの子は本当にPDAなのか？
 
+- rid：52
 - 公開日：2025-01-23
 - 英語タイトル：Doubting your child is PDA when they are doing well
 - 状態：日本語概要あり（原文未照合）
@@ -278,6 +305,7 @@
 
 ## PDAの子育てに欠けがちなもの：太陽と土壌の比喩
 
+- rid：51
 - 公開日：2024-12-19
 - 英語タイトル：The missing piece in PDA parenting: radical acceptance
 - 状態：日本語概要あり（原文未照合）
@@ -288,6 +316,7 @@
 
 ## なぜPDA児は眠れないのか、そして何が実際に役立つか
 
+- rid：48
 - 公開日：2024-11-28
 - 英語タイトル：Why your PDA child won't sleep and what actually helps
 - 状態：日本語概要あり（原文未照合）
@@ -298,6 +327,7 @@
 
 ## PDAと共同調整：保護者の存在がすべてを変える
 
+- rid：47
 - 公開日：2024-11-14
 - 英語タイトル：PDA and co-regulation: why your presence changes everything
 - 状態：日本語概要あり（原文未照合）
@@ -308,6 +338,7 @@
 
 ## PDA環境調整が実生活でどう見えるか
 
+- rid：45
 - 公開日：2024-09-12
 - 英語タイトル：What using PDA accommodations looks like in real life
 - 状態：日本語概要あり（原文未照合）
@@ -318,6 +349,7 @@
 
 ## 自分の直感を信じ直す：PDAの親へ
 
+- rid：43
 - 公開日：2024-08-29
 - 英語タイトル：Trusting your instincts as a PDA parent
 - 状態：日本語概要あり（原文未照合）
@@ -328,6 +360,7 @@
 
 ## PDA環境調整：なぜ事態は良くなる前に悪く見えるのか
 
+- rid：41
 - 公開日：2024-08-18
 - 英語タイトル：PDA accommodations and why things look worse before better
 - 状態：日本語概要あり（原文未照合）
@@ -338,6 +371,7 @@
 
 ## PDAと最も改善しにくい基本的欲求：6年間で学んだこと
 
+- rid：40
 - 公開日：2024-08-16
 - 英語タイトル：PDA and the &quot;Stickiest Basic Need&quot;: what six years taught me
 - 状態：日本語概要あり（原文未照合）
@@ -348,6 +382,7 @@
 
 ## 励ましが必要な人へ：PDAの親に向けた言葉
 
+- rid：38
 - 公開日：2024-07-26
 - 英語タイトル：A pep talk for tired PDA parents
 - 状態：日本語概要あり（原文未照合）
@@ -358,6 +393,7 @@
 
 ## バスケットボールキャンプでの一週間：父親の視点から
 
+- rid：34
 - 公開日：2024-06-28
 - 英語タイトル：When your PDA child gets stuck: a basketball camp story
 - 状態：日本語概要あり（原文未照合）
@@ -368,6 +404,7 @@
 
 ## なぜPDAメルトダウンは突然に起こるように見えるのか
 
+- rid：33
 - 公開日：2024-06-21
 - 英語タイトル：Why PDA meltdowns seem to come out of nowhere
 - 状態：日本語概要あり（原文未照合）
@@ -378,6 +415,7 @@
 
 ## 感覚処理と作業療法：PDAの子どもに合う関わり方
 
+- rid：29
 - 公開日：2024-04-26
 - 英語タイトル：PDA and occupational therapy: five things that changed everything
 - 状態：日本語概要あり（原文未照合）
@@ -388,6 +426,7 @@
 
 ## 外部の専門家より、親が持つ専門性
 
+- rid：28
 - 公開日：2024-04-12
 - 英語タイトル：PDA parenting: you are the expert your child needs
 - 状態：日本語概要あり（原文未照合）
@@ -398,6 +437,7 @@
 
 ## PDA、自律性、そして食事：砂糖でコーティングされた台所の物語
 
+- rid：27
 - 公開日：2024-04-05
 - 英語タイトル：PDA, autonomy, and food: a sugar-coated kitchen story
 - 状態：日本語概要あり（原文未照合）
@@ -408,6 +448,7 @@
 
 ## 家では一番大変になるのは、家族を一番信頼しているから
 
+- rid：26
 - 公開日：2024-03-22
 - 英語タイトル：PDA parent blame: why you see the hardest behavior
 - 状態：日本語概要あり（原文未照合）
@@ -418,6 +459,7 @@
 
 ## なぜ依然として「病的要求回避」という用語を使い続けるのか
 
+- rid：25
 - 公開日：2024-03-15
 - 英語タイトル：Why I still use the term Pathological Demand Avoidance
 - 状態：日本語概要あり（原文未照合）
@@ -428,6 +470,7 @@
 
 ## PDA児に安全を示す七つの方法
 
+- rid：23
 - 公開日：2024-02-23
 - 英語タイトル：How to signal safety to your PDA child: seven ways
 - 状態：日本語概要あり（原文未照合）
@@ -438,6 +481,7 @@
 
 ## 「将来への不安」が子育てを動かしていないか
 
+- rid：22
 - 公開日：2024-02-09
 - 英語タイトル：Is fear of the future driving your PDA parenting decisions
 - 状態：日本語概要あり（原文未照合）
@@ -448,6 +492,7 @@
 
 ## PDAを知る前に子育てした自分を許すこと
 
+- rid：21
 - 公開日：2024-02-02
 - 英語タイトル：Forgiving yourself for parenting before you knew about PDA
 - 状態：日本語概要あり（原文未照合）
@@ -458,6 +503,7 @@
 
 ## 画面は良くも悪くもある：子どもをよく観察する
 
+- rid：20
 - 公開日：2024-01-19
 - 英語タイトル：PDA screen time: how to figure out what works for your child
 - 状態：日本語概要あり（原文未照合）
@@ -468,6 +514,7 @@
 
 ## 正される日々の中で：ディフュージョンという関わり方
 
+- rid：19
 - 公開日：2024-01-12
 - 英語タイトル：What to do when your PDA child constantly corrects you
 - 状態：日本語概要あり（原文未照合）
@@ -478,6 +525,7 @@
 
 ## なぜきょうだいの誕生日がPDA児にとって難しいのか
 
+- rid：17
 - 公開日：2023-11-17
 - 英語タイトル：Why sibling birthdays are so hard for PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -488,6 +536,7 @@
 
 ## PDAと休暇：興奮が耐え難くなるとき
 
+- rid：16
 - 公開日：2023-11-10
 - 英語タイトル：PDA and the holidays: when excitement becomes too much
 - 状態：日本語概要あり（原文未照合）
@@ -498,6 +547,7 @@
 
 ## スポーツがPDA脅威反応を引き起こすとき
 
+- rid：13
 - 公開日：2023-10-06
 - 英語タイトル：When sports trigger a PDA threat response
 - 状態：日本語概要あり（原文未照合）
@@ -508,6 +558,7 @@
 
 ## 環境調整か活性化か：PDA親が日々直面する選択
 
+- rid：12
 - 公開日：2023-09-22
 - 英語タイトル：Accommodate or activate: a choice PDA parents face daily
 - 状態：日本語概要あり（原文未照合）
@@ -518,6 +569,7 @@
 
 ## 安全を示すこと：わが子の食事を助けたもの
 
+- rid：11
 - 公開日：2023-09-08
 - 英語タイトル：Signaling safety: what helped my PDA child eat
 - 状態：日本語概要あり（原文未照合）
@@ -528,6 +580,7 @@
 
 ## PDAの視点で感覚の評価を見直す
 
+- rid：10
 - 公開日：2023-08-31
 - 英語タイトル：Why &quot;my body won&#39;t let me&quot; is real for PDA kids
 - 状態：日本語概要あり（原文未照合）
@@ -538,6 +591,7 @@
 
 ## 特別な興味が、子どもとつながる道になる
 
+- rid：9
 - 公開日：2023-08-11
 - 英語タイトル：What PDA special interests really teach our kids
 - 状態：日本語概要あり（原文未照合）
@@ -548,6 +602,7 @@
 
 ## 神経科学だけではない、親を支えるもの
 
+- rid：8
 - 公開日：2023-08-04
 - 英語タイトル：Trusting your gut as a PDA parent
 - 状態：日本語概要あり（原文未照合）
@@ -558,6 +613,7 @@
 
 ## ラディカル・アクセプタンス：ありのままを受け入れる
 
+- rid：6
 - 公開日：2023-06-30
 - 英語タイトル：What radical acceptance gave me as a PDA parent
 - 状態：日本語概要あり（原文未照合）
@@ -568,6 +624,7 @@
 
 ## 「〜していいよ」という言い方で、会話が変わった
 
+- rid：5
 - 公開日：2023-06-23
 - 英語タイトル：Two words that can change communication with your PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -578,6 +635,7 @@
 
 ## PDAの子どもに勝たせることの意味
 
+- rid：4
 - 公開日：2023-06-16
 - 英語タイトル：Why letting your PDA child win every game actually helps
 - 状態：日本語概要あり（原文未照合）
@@ -588,6 +646,7 @@
 
 ## 療法がうまくいかなくなるのはなぜか
 
+- rid：2
 - 公開日：2023-05-26
 - 英語タイトル：Why therapy works and then stops for PDA children
 - 状態：日本語概要あり（原文未照合）

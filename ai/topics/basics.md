@@ -8,6 +8,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDA児の子育てが絶え間ない拒絶のように感じるとき
 
+- rid：103
 - 公開日：2026-10-02
 - 英語タイトル：When parenting a PDA child feels like constant rejection
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## なぜ「考える脳」を使った戦略がPDA児に失敗するのか
 
+- rid：99
 - 公開日：2026-07-03
 - 英語タイトル：Why thinking-brain strategies fail PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## 活性化させるか、配慮するか：朝の選択
 
+- rid：97
 - 公開日：2026-06-12
 - 英語タイトル：The choice point at the heart of PDA parenting
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDAという理解の枠組みが子どもの見え方をどう変えるか
 
+- rid：94
 - 公開日：2026-05-15
 - 英語タイトル：How the PDA lens can change the way you see your child
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDA児に境界線を設定してよい
 
+- rid：90
 - 公開日：2026-04-17
 - 英語タイトル：You are allowed to set boundaries with your PDA child
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## かんしゃくは敵ではない：神経系からの信号として見る
 
+- rid：83
 - 公開日：2026-01-16
 - 英語タイトル：PDA meltdowns don&#39;t mean you&#39;re doing it wrong
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## 私のパニック発作がPDA児について教えてくれたこと
 
+- rid：77
 - 公開日：2025-10-31
 - 英語タイトル：What my panic attack taught me about my PDA kids
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDAのアプローチに疑問を持ったとき、何が私を安心させたか
 
+- rid：73
 - 公開日：2025-09-12
 - 英語タイトル：What reassured me when I doubted my PDA approach
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## 一番小さくて、一番難しい変化：教えるのをやめて聞く
 
+- rid：71
 - 公開日：2025-07-18
 - 英語タイトル：Why teaching in the moment backfires with PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDA環境調整：なぜ事態は良くなる前に悪く見えるのか
 
+- rid：41
 - 公開日：2024-08-18
 - 英語タイトル：PDA accommodations and why things look worse before better
 - 状態：日本語概要あり（原文未照合）
@@ -108,6 +118,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## 外部の専門家より、親が持つ専門性
 
+- rid：28
 - 公開日：2024-04-12
 - 英語タイトル：PDA parenting: you are the expert your child needs
 - 状態：日本語概要あり（原文未照合）
@@ -118,6 +129,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDA、自律性、そして食事：砂糖でコーティングされた台所の物語
 
+- rid：27
 - 公開日：2024-04-05
 - 英語タイトル：PDA, autonomy, and food: a sugar-coated kitchen story
 - 状態：日本語概要あり（原文未照合）
@@ -128,6 +140,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## なぜ依然として「病的要求回避」という用語を使い続けるのか
 
+- rid：25
 - 公開日：2024-03-15
 - 英語タイトル：Why I still use the term Pathological Demand Avoidance
 - 状態：日本語概要あり（原文未照合）
@@ -138,6 +151,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDAと食事：四年間の手放すことの学び
 
+- rid：24
 - 公開日：2024-03-01
 - 英語タイトル：PDA eating: four years of learning to let go
 - 状態：日本語概要あり（原文未照合）
@@ -148,6 +162,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDAの視点で感覚の評価を見直す
 
+- rid：10
 - 公開日：2023-08-31
 - 英語タイトル：Why &quot;my body won&#39;t let me&quot; is real for PDA kids
 - 状態：日本語概要あり（原文未照合）
@@ -158,6 +173,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## 特別な興味が、子どもとつながる道になる
 
+- rid：9
 - 公開日：2023-08-11
 - 英語タイトル：What PDA special interests really teach our kids
 - 状態：日本語概要あり（原文未照合）
@@ -168,6 +184,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## PDAの子どもは全員自閉症なのか
 
+- rid：3
 - 公開日：2023-06-09
 - 英語タイトル：Are all PDA children autistic? Here is what we know
 - 状態：日本語概要あり（原文未照合）
@@ -178,6 +195,7 @@ PDAという理解の枠組み、用語、概念の入口。
 
 ## 療法がうまくいかなくなるのはなぜか
 
+- rid：2
 - 公開日：2023-05-26
 - 英語タイトル：Why therapy works and then stops for PDA children
 - 状態：日本語概要あり（原文未照合）

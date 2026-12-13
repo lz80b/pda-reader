@@ -8,6 +8,7 @@
 
 ## DAAQ：保護者と臨床医のためのPDAスクリーニングツール
 
+- rid：109
 - 公開日：2026-11-13
 - 英語タイトル：The DAAQ: a PDA screening tool for parents and clinicians
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## なぜ「考える脳」を使った戦略がPDA児に失敗するのか
 
+- rid：99
 - 公開日：2026-07-03
 - 英語タイトル：Why thinking-brain strategies fail PDA children
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## PDAという理解の枠組みが子どもの見え方をどう変えるか
 
+- rid：94
 - 公開日：2026-05-15
 - 英語タイトル：How the PDA lens can change the way you see your child
 - 状態：日本語概要あり（原文未照合）
@@ -38,6 +41,7 @@
 
 ## PDA研究：ミシガン大学の研究が見つけたこと
 
+- rid：79
 - 公開日：2025-11-21
 - 英語タイトル：PDA research: what our University of Michigan study found
 - 状態：日本語概要あり（原文未照合）
@@ -48,6 +52,7 @@
 
 ## 同じ経験を持つ親とのつながり
 
+- rid：65
 - 公開日：2025-05-29
 - 英語タイトル：How finding one other PDA parent changed everything
 - 状態：日本語概要あり（原文未照合）
@@ -58,6 +63,7 @@
 
 ## 診断がなくてもPDAレンズを使い始めた理由
 
+- rid：53
 - 公開日：2025-01-30
 - 英語タイトル：Why I started using the PDA lens even without a diagnosis
 - 状態：日本語概要あり（原文未照合）
@@ -68,6 +74,7 @@
 
 ## 2025年に向けたAt Peace Parentsのビジョン
 
+- rid：50
 - 公開日：2024-12-12
 - 英語タイトル：Why PDA families deserve better than what the system offers
 - 状態：日本語概要あり（原文未照合）
@@ -78,6 +85,7 @@
 
 ## 自分の直感を信じ直す：PDAの親へ
 
+- rid：43
 - 公開日：2024-08-29
 - 英語タイトル：Trusting your instincts as a PDA parent
 - 状態：日本語概要あり（原文未照合）
@@ -88,6 +96,7 @@
 
 ## なぜ依然として「病的要求回避」という用語を使い続けるのか
 
+- rid：25
 - 公開日：2024-03-15
 - 英語タイトル：Why I still use the term Pathological Demand Avoidance
 - 状態：日本語概要あり（原文未照合）
@@ -98,6 +107,7 @@
 
 ## PDAの子どもは全員自閉症なのか
 
+- rid：3
 - 公開日：2023-06-09
 - 英語タイトル：Are all PDA children autistic? Here is what we know
 - 状態：日本語概要あり（原文未照合）

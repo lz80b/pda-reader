@@ -8,6 +8,7 @@
 
 ## きょうだいを再び分けるという難しい決断：PDA児ときょうだいの生活分離
 
+- rid：57
 - 公開日：2025-03-20
 - 英語タイトル：PDA siblings and the hard decision to separate the kids...again
 - 状態：日本語概要あり（原文未照合）
@@ -18,6 +19,7 @@
 
 ## PDAときょうだい児のメンタルヘルス：短いガイド
 
+- rid：39
 - 公開日：2024-08-02
 - 英語タイトル：PDA, siblings and mental health: a short guide
 - 状態：日本語概要あり（原文未照合）
@@ -28,6 +30,7 @@
 
 ## なぜきょうだいの誕生日がPDA児にとって難しいのか
 
+- rid：17
 - 公開日：2023-11-17
 - 英語タイトル：Why sibling birthdays are so hard for PDA children
 - 状態：日本語概要あり（原文未照合）

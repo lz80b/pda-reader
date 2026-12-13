@@ -22,7 +22,7 @@ from pathlib import Path
 
 REQUIRED = [
     "id", "type", "source", "author", "published_at",
-    "title_en", "title_ja", "url", "summary_ja", "tags", "content_type",
+    "title_en", "title_ja", "url", "summary_ja", "tags", "content_type", "rid",
 ]
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -112,10 +112,42 @@ def validate(articles, source: str) -> None:
     print(f"{source}: {len(articles)} articles, {len(featured)} featured")
 
 
+def validate_rids(articles: list, registry) -> None:
+    """rid: positive integer, unique, present in the registry, and the registry
+    entry for each article matches. The registry itself must have unique values."""
+    if not isinstance(registry, dict):
+        fail("data/rids.json: must be an object of id -> rid")
+        return
+    reg_values = list(registry.values())
+    if not all(isinstance(v, int) and not isinstance(v, bool) and v >= 1 for v in reg_values):
+        fail("data/rids.json: every rid must be a positive integer")
+    if len(set(reg_values)) != len(reg_values):
+        fail("data/rids.json: duplicate rid values in registry")
+    seen: dict[int, str] = {}
+    for a in articles:
+        if not isinstance(a, dict):
+            continue
+        aid, rid = a.get("id"), a.get("rid")
+        if not isinstance(rid, int) or isinstance(rid, bool) or rid < 1:
+            fail(f"data/articles.json[{aid}]: rid must be a positive integer, got {rid!r}")
+            continue
+        if rid in seen:
+            fail(f"data/articles.json: rid {rid} used by both {seen[rid]} and {aid}")
+        seen[rid] = str(aid)
+        if registry.get(aid) != rid:
+            fail(f"data/articles.json[{aid}]: rid {rid} does not match data/rids.json ({registry.get(aid)!r})")
+    print(f"data/rids.json: {len(registry)} registered rids (max {max(reg_values, default=0)})")
+
+
 def main() -> None:
     articles = load("data/articles.json")
     if articles is not None:
         validate(articles, "data/articles.json")
+        registry = load("data/rids.json")
+        if registry is None:
+            fail("data/rids.json: missing")
+        else:
+            validate_rids(articles, registry)
 
     raw = load("data/articles_raw.json")
     if raw is not None:
