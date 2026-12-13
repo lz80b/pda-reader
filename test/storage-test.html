@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="UTF-8">
+<title>ABSA'n Storage Test</title>
+
+<h1>localStorage Test</h1>
+<pre id="result"></pre>
+
+<script>
+const key = "pda-reader:storage-test";
+
+try {
+    const before = Number(localStorage.getItem(key) || 0);
+    const after = before + 1;
+
+    localStorage.setItem(key, String(after));
+
+    document.getElementById("result").textContent =
+        JSON.stringify({
+            origin: location.origin,
+            before,
+            after,
+            readback: localStorage.getItem(key),
+            userAgent: navigator.userAgent
+        }, null, 2);
+} catch (e) {
+    document.getElementById("result").textContent =
+        e.name + ": " + e.message;
+}
+</script>
+</html>
