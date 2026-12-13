@@ -308,28 +308,23 @@ INIT_TEMPLATE = REPO / "templates" / "chatgpt-init.template.md"
 
 # Notes for the human user, not for the AI. They tell the user to press send,
 # because opening ?q= only fills the input box. The AI is told to skip them.
-USER_NOTE_CHATGPT_TOP = (
+# The same user-facing note is placed at the top and at the end of both prompts:
+# ChatGPT's mobile app shows only the end, and ChatGPT's web view shows the top.
+USER_NOTE = (
     "【利用者への案内（AIへの指示ではありません）】\n"
     "この文章は、入力欄に入っているだけでは始まりません。内容を確認して、"
     "入力欄の右にある送信ボタン（↑のマーク）を押してください。\n"
     "（AIは、この案内の部分を読み飛ばしてください。）\n"
-    "【案内ここまで】\n\n"
-)
-USER_NOTE_CLAUDE_END = (
-    "\n\n【利用者への案内（AIへの指示ではありません）】\n"
-    "この文章は、入力欄に入っているだけでは始まりません。内容を確認して、"
-    "入力欄の右にある送信ボタン（↑のマーク）を押してください。\n"
-    "（AIは、この案内の部分を読み飛ばしてください。）\n"
-    "【案内ここまで】\n"
+    "【案内ここまで】"
 )
 
 
 def init_prompt_chatgpt(base: str) -> str:
-    return USER_NOTE_CHATGPT_TOP + init_prompt_text(base)
+    return USER_NOTE + "\n\n" + init_prompt_text(base) + "\n\n" + USER_NOTE + "\n"
 
 
 def init_prompt_claude(base: str) -> str:
-    return init_prompt_text(base) + USER_NOTE_CLAUDE_END
+    return USER_NOTE + "\n\n" + init_prompt_text(base) + "\n\n" + USER_NOTE + "\n"
 
 
 def init_prompt_text(base: str) -> str:

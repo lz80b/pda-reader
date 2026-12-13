@@ -24,8 +24,8 @@ APIキー・サーバー・ビルド工程は不要です。HTML / CSS / JavaScr
 | `ai/catalog.md` / `ai/catalog.html` | 全記事の簡潔な索引（110件、概要なし） |
 | `ai/topics/*.md` / `*.html` | テーマ別索引（14テーマ、概要つき） |
 | `ai/index.html` | AI向け資料のHTML版の入口（スクリプトなし） |
-| `ai/init-prompt-chatgpt.txt` | ChatGPTに渡す初期化プロンプト（冒頭に送信ボタンの案内。コピーボタンもこれを使う）（生成物。手で直さない） |
-| `ai/init-prompt-claude.txt` | Claudeに渡す初期化プロンプト（末尾に送信ボタンの案内）（生成物。手で直さない） |
+| `ai/init-prompt-chatgpt.txt` | ChatGPTに渡す初期化プロンプト（冒頭と末尾に送信ボタンの案内。コピーボタンもこれを使う）（生成物。手で直さない） |
+| `ai/init-prompt-claude.txt` | Claudeに渡す初期化プロンプト（冒頭と末尾に送信ボタンの案内）（生成物。手で直さない） |
 | `templates/chatgpt-init.template.md` | 初期化プロンプトのテンプレート。テーマ名・URLは `build-ai.py` が `THEMES` とBASE_URLから埋める |
 | `data/themes.json` | テーマ定義（`THEMES` から生成）。人間向けUIのテーマ絞り込みに使う |
 | `data/rids.json` | 記事の既読番号（rid）の台帳（記事ID → rid）。一度割り当てた番号は変更・再利用しない。`merge-articles.py` が更新する |
