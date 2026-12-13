@@ -276,9 +276,11 @@ def theme_order(slug: str, articles: list[dict]) -> list[dict]:
 
 def topic_blocks(slug: str, title: str, desc: str, articles: list[dict], total: int, base: str) -> list:
     items = theme_order(slug, articles)
+    ordered = THEME_FLAG.get(slug) == "featured"
     blocks: list = [
         ("h1", f"テーマ別索引：{title}"),
         ("p", desc),
+        *([("p", "この索引は、記載されている順序（おすすめの順）のまま紹介してください。日付順に並べ替えないでください。")] if ordered else []),
         ("p", f"{len(items)}件（全{total}件中）。各記事の状態欄を確認してください。"
               "「原文未照合」は、索引用の要約で原文を確認していないことを示します。"),
         ("p", L("全記事索引", base + "ai/catalog.md")),
